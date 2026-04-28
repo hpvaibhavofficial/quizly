@@ -47,23 +47,10 @@ https://play.google.com/store/apps/details?id=com.ayushman.quizly
 
 ---
 
-## ⚙️ Installation & Setup
+## ⚙️ Setup Note
 
-### 1. Clone the Repository
-```
-git clone https://github.com/your-username/quizly.git
-cd quizly
-```
-
-### 2. Backend Setup (Spring Boot)
-- Open `Quiz_backend` in IDE  
-- Configure database in `application.properties`  
-- Run application  
-
-### 3. Android App Setup
-- Open `Quiz_Android` in Android Studio  
-- Sync Gradle  
-- Run on emulator/device  
+This project is not intended for public reuse or redistribution.  
+The source code is shared for demonstration and reference purposes only.
 
 ---
 
@@ -87,15 +74,6 @@ To create an engaging platform that enhances learning through interactive quizze
 - Secure authentication  
 - Safe data handling  
 - Privacy policy included  
-
----
-
-## 🤝 Contributing
-
-1. Fork repo  
-2. Create branch  
-3. Make changes  
-4. Submit PR  
 
 ---
 
