@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!--
+        Trophy cup (Material "emoji_events"):
+        - Cup body with two side handles
+        - Vertical stem connecting cup to base
+        - Flat base / pedestal
+        - Neck + base bar at bottom
+    -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M19,5L17,5L17,3L7,3L7,5L5,5C3.9,5 3,5.9 3,7L3,8C3,10.55 4.92,12.63 7.39,12.93C8.2,14.74 9.97,16.03 12,16.31L12,18L9,18C8.45,18 8,18.45 8,19L8,21L16,21L16,19C16,18.45 15.55,18 15,18L12,18L12,16.31C14.03,16.03 15.8,14.74 16.61,12.93C19.08,12.63 21,10.55 21,8L21,7C21,5.9 20.1,5 19,5ZM5,8L5,7L7,7L7,11.82C5.84,11.4 5,10.3 5,9L5,8ZM12,14C9.79,14 8,12.21 8,10L8,5L16,5L16,10C16,12.21 14.21,14 12,14ZM19,9C19,10.3 18.16,11.4 17,11.82L17,7L19,7L19,8Z" />
+
+</vector>

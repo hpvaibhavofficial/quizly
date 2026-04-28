@@ -1,0 +1,673 @@
+{
+  "examCards": [
+    {
+      "id": "upsc",
+      "title": "UPSC",
+      "subtitle": "Civil services + central enforcement tracks",
+      "fields": [
+        {
+          "id": "cse_prelims",
+          "title": "CSE Prelims (GS Paper-I)",
+          "subtitle": "100 MCQs · 2 hrs · Negative marking",
+          "topics": [
+            { "id": "polity", "title": "Indian Polity", "categoryPrompt": "Indian government exam preparation | Exam: UPSC CSE Prelims | Subject: Indian Polity | Topic: Indian Constitution, Fundamental Rights, Directive Principles, Parliament, Judiciary, Federalism, Local Self-Government | Exam style: objective MCQ with negative marking" },
+            { "id": "history_ancient", "title": "Ancient & Medieval History", "categoryPrompt": "Indian government exam preparation | Exam: UPSC CSE Prelims | Subject: History | Topic: Indus Valley Civilisation, Vedic Period, Mauryas, Guptas, Delhi Sultanate, Mughal Empire, Bhakti Movement | Exam style: objective MCQ with negative marking" },
+            { "id": "history_modern", "title": "Modern Indian History", "categoryPrompt": "Indian government exam preparation | Exam: UPSC CSE Prelims | Subject: History | Topic: British colonialism, Freedom Movement, 1857 revolt, Gandhi, Partition, Social reform movements | Exam style: objective MCQ with negative marking" },
+            { "id": "geography_physical", "title": "Physical Geography", "categoryPrompt": "Indian government exam preparation | Exam: UPSC CSE Prelims | Subject: Geography | Topic: Geomorphology, Climatology, Oceanography, Biogeography, Physical features of India | Exam style: objective MCQ with negative marking" },
+            { "id": "geography_india", "title": "Indian Geography", "categoryPrompt": "Indian government exam preparation | Exam: UPSC CSE Prelims | Subject: Geography | Topic: Rivers, Soils, Agriculture, Mineral resources, Transport, Population distribution in India | Exam style: objective MCQ with negative marking" },
+            { "id": "economy", "title": "Indian Economy", "categoryPrompt": "Indian government exam preparation | Exam: UPSC CSE Prelims | Subject: Economy | Topic: National income, Inflation, Monetary and fiscal policy, Banking system, Five-year plans, Budget, WTO, IMF | Exam style: objective MCQ with negative marking" },
+            { "id": "environment", "title": "Environment & Ecology", "categoryPrompt": "Indian government exam preparation | Exam: UPSC CSE Prelims | Subject: Environment | Topic: Ecology basics, Biodiversity, Climate change, Protected areas, Environmental laws, International conventions (Kyoto, Paris, CBD) | Exam style: objective MCQ with negative marking" },
+            { "id": "science_tech", "title": "Science & Technology", "categoryPrompt": "Indian government exam preparation | Exam: UPSC CSE Prelims | Subject: Science and Technology | Topic: Space technology (ISRO), Defence technology, Biotechnology, Nanotechnology, IT & AI, Nuclear energy | Exam style: objective MCQ with negative marking" },
+            { "id": "current_affairs", "title": "Current Affairs", "categoryPrompt": "Indian government exam preparation | Exam: UPSC CSE Prelims | Subject: Current Affairs | Topic: National and international events, Government schemes, Awards, Sports, Summits, Important reports and indices | Exam style: objective MCQ with negative marking" }
+          ]
+        },
+        {
+          "id": "capf_ac_objective",
+          "title": "CAPF AC (Paper-I)",
+          "subtitle": "General Ability & Intelligence MCQ",
+          "topics": [
+            { "id": "general_mental_ability", "title": "General Mental Ability", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: General Mental Ability | Topic: Logical reasoning, analytical ability, non-verbal reasoning, data sufficiency | Exam style: objective MCQ" },
+            { "id": "general_science_capf", "title": "General Science", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: General Science | Topic: Physics, Chemistry, Biology at 10+2 level | Exam style: objective MCQ" },
+            { "id": "history_capf", "title": "History & Culture", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: History and Culture | Topic: Indian history, Freedom movement, World history, Art and culture | Exam style: objective MCQ" },
+            { "id": "polity_capf", "title": "Indian Polity", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: Indian Polity | Topic: Constitution, Parliament, Judiciary, Central-state relations | Exam style: objective MCQ" },
+            { "id": "security_issues", "title": "Security & Internal Affairs", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: Security Issues | Topic: Internal security challenges, Terrorism, Naxalism, Border management, Cyber security | Exam style: objective MCQ" },
+            { "id": "quant_reasoning", "title": "Quant & Reasoning", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: Quantitative aptitude and reasoning | Topic: Number system, Percentage, Averages, Ratio, Coded relations, Blood relations, Directions | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "epfo_eo",
+          "title": "EPFO EO / AO",
+          "subtitle": "Recruitment test MCQ",
+          "topics": [
+            { "id": "industrial_relations", "title": "Industrial Relations & Labour Laws", "categoryPrompt": "Indian government exam preparation | Exam: EPFO EO AO | Subject: Industrial Relations and Labour Laws | Topic: Trade unions, Collective bargaining, Industrial disputes, Factories Act, Minimum Wages Act, Payment of Wages Act | Exam style: objective MCQ" },
+            { "id": "social_security", "title": "Social Security Legislation", "categoryPrompt": "Indian government exam preparation | Exam: EPFO EO AO | Subject: Social Security in India | Topic: EPF Act 1952, EPS 1995, EDLI scheme, ESI Act, Maternity Benefit Act, Gratuity Act | Exam style: objective MCQ" },
+            { "id": "accounting_epfo", "title": "Accounting & Auditing", "categoryPrompt": "Indian government exam preparation | Exam: EPFO EO AO | Subject: Accounting and Auditing | Topic: Financial accounting basics, Journal entries, Trial balance, P&L account, Balance sheet, Auditing concepts | Exam style: objective MCQ" },
+            { "id": "ga_aptitude", "title": "General Awareness & Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: EPFO EO AO | Subject: General Awareness and Aptitude | Topic: Current affairs, Indian economy, Labour statistics, Quantitative aptitude, English comprehension | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "ssc",
+      "title": "SSC",
+      "subtitle": "Tier-wise prep for SSC's top recruitments",
+      "fields": [
+        {
+          "id": "ssc_cgl",
+          "title": "SSC CGL",
+          "subtitle": "Tier-I & Tier-II objective prep",
+          "topics": [
+            { "id": "cgl_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: SSC CGL Tier I and Tier II | Subject: Quantitative Aptitude | Topic: Number system, Percentage, Ratio, Profit & Loss, SI & CI, Time-Speed-Distance, Trigonometry, Geometry, Mensuration, Algebra, Data interpretation | Exam style: objective MCQ" },
+            { "id": "cgl_reasoning", "title": "Reasoning & General Intelligence", "categoryPrompt": "Indian government exam preparation | Exam: SSC CGL Tier I | Subject: Reasoning | Topic: Analogy, Classification, Series, Coding-Decoding, Blood relations, Directions, Venn diagrams, Syllogism, Matrix, Mirror images | Exam style: objective MCQ" },
+            { "id": "cgl_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: SSC CGL Tier I and II | Subject: English Language | Topic: Reading comprehension, Fill in the blanks, Error spotting, Sentence improvement, Synonyms, Antonyms, One word substitution, Idioms and phrases, Active-passive, Direct-indirect speech | Exam style: objective MCQ" },
+            { "id": "cgl_ga", "title": "General Awareness", "categoryPrompt": "Indian government exam preparation | Exam: SSC CGL Tier I | Subject: General Awareness | Topic: History, Geography, Polity, Economy, Science & Technology, Static GK, Current affairs, Sports, Books & authors | Exam style: objective MCQ" },
+            { "id": "cgl_computer", "title": "Computer Proficiency", "categoryPrompt": "Indian government exam preparation | Exam: SSC CGL Tier II Module II | Subject: Computer Knowledge | Topic: MS Office (Word, Excel, PowerPoint), Internet basics, Operating systems, Networking basics, Shortcuts, Database concepts | Exam style: objective MCQ" },
+            { "id": "cgl_statistics", "title": "Statistics (JSO Posts)", "categoryPrompt": "Indian government exam preparation | Exam: SSC CGL Tier II Paper-III | Subject: Statistics | Topic: Collection and representation of data, Measures of central tendency, Dispersion, Correlation, Regression, Index numbers, Time series, Probability, Sampling theory | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "ssc_chsl",
+          "title": "SSC CHSL",
+          "subtitle": "Tier-I & Tier-II objective prep",
+          "topics": [
+            { "id": "chsl_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: SSC CHSL | Subject: Quantitative Aptitude | Topic: Number system, Simplification, Fractions, LCM-HCF, Percentage, Profit-Loss, Ratio, Average, SI-CI, Geometry, Mensuration | Exam style: objective MCQ" },
+            { "id": "chsl_reasoning", "title": "Reasoning", "categoryPrompt": "Indian government exam preparation | Exam: SSC CHSL | Subject: Reasoning | Topic: Analogy, Odd one out, Series, Coding-decoding, Blood relations, Directions, Alphabetical series, Logical Venn diagram | Exam style: objective MCQ" },
+            { "id": "chsl_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: SSC CHSL | Subject: English Language | Topic: Spot the error, Fill in the blanks, Synonyms, Antonyms, Spelling correction, Idioms and phrases, One word substitution, Sentence rearrangement, Cloze test | Exam style: objective MCQ" },
+            { "id": "chsl_ga", "title": "General Awareness", "categoryPrompt": "Indian government exam preparation | Exam: SSC CHSL | Subject: General Awareness | Topic: History, Geography, Indian Polity, Economy, Science, Current affairs, Static GK | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "ssc_cpo",
+          "title": "SSC CPO (SI/ASI)",
+          "subtitle": "Paper-I & II objective prep",
+          "topics": [
+            { "id": "cpo_reasoning", "title": "Reasoning", "categoryPrompt": "Indian government exam preparation | Exam: SSC CPO Sub-Inspector Paper I | Subject: Reasoning | Topic: Analogy, Coding-Decoding, Blood relations, Odd one out, Sitting arrangement, Syllogism, Direction sense | Exam style: objective MCQ" },
+            { "id": "cpo_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: SSC CPO Sub-Inspector Paper I | Subject: Quantitative Aptitude | Topic: Number system, Percentage, Profit-Loss, Simple Interest, Algebra, Geometry, Trigonometry, Statistics | Exam style: objective MCQ" },
+            { "id": "cpo_english", "title": "English", "categoryPrompt": "Indian government exam preparation | Exam: SSC CPO Sub-Inspector Paper II | Subject: English | Topic: Reading comprehension, Error detection, Sentence improvement, Synonyms-Antonyms, One word substitution, Para jumbles, Cloze test | Exam style: objective MCQ" },
+            { "id": "cpo_gk", "title": "General Knowledge", "categoryPrompt": "Indian government exam preparation | Exam: SSC CPO Sub-Inspector Paper I | Subject: General Knowledge | Topic: History, Geography, Indian Polity, Economy, Science, Current events, Static GK | Exam style: objective MCQ" },
+            { "id": "cpo_computer", "title": "Computer Awareness", "categoryPrompt": "Indian government exam preparation | Exam: SSC CPO Sub-Inspector Paper I | Subject: Computer Knowledge | Topic: Computer fundamentals, MS Office, Internet, Networking basics, Cyber security basics | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "ssc_mts",
+          "title": "SSC MTS",
+          "subtitle": "Paper-I objective prep",
+          "topics": [
+            { "id": "mts_numerical", "title": "Numerical Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: SSC MTS Paper I | Subject: Numerical and Mathematical Ability | Topic: Number system, Basic arithmetic, Fractions, LCM-HCF, Percentage, Simple Interest, Ratio, Mensuration | Exam style: objective MCQ" },
+            { "id": "mts_reasoning", "title": "Reasoning & Problem Solving", "categoryPrompt": "Indian government exam preparation | Exam: SSC MTS Paper I | Subject: Reasoning and Problem Solving | Topic: Non-verbal reasoning, Analogy, Series, Spatial orientation, Similarities and differences | Exam style: objective MCQ" },
+            { "id": "mts_english", "title": "General English", "categoryPrompt": "Indian government exam preparation | Exam: SSC MTS Paper I | Subject: General English | Topic: Basic grammar, Vocabulary, Fill in the blanks, Sentence correction, Comprehension passage (class 10 level) | Exam style: objective MCQ" },
+            { "id": "mts_ga", "title": "General Awareness", "categoryPrompt": "Indian government exam preparation | Exam: SSC MTS Paper I | Subject: General Awareness | Topic: India and neighbours, Sports, Culture, Geography, Economic scene, General polity, Indian constitution, Scientific research | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "banking",
+      "title": "Banking",
+      "subtitle": "Prelims-to-mains bank exam practice hub",
+      "fields": [
+        {
+          "id": "ibps_po",
+          "title": "IBPS PO",
+          "subtitle": "Prelims + Mains prep",
+          "topics": [
+            { "id": "ibps_po_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: IBPS PO Prelims and Mains | Subject: Quantitative Aptitude | Topic: Number series, Simplification, Quadratic equation, Data sufficiency, Percentage, Profit-Loss, Time & Work, SI-CI, Speed-Distance | Exam style: objective MCQ" },
+            { "id": "ibps_po_reasoning", "title": "Reasoning Ability", "categoryPrompt": "Indian government exam preparation | Exam: IBPS PO Prelims and Mains | Subject: Reasoning | Topic: Puzzles (floor, box, circular), Seating arrangement, Syllogism, Coding-decoding, Blood relations, Input-output, Direction sense, Inequalities | Exam style: objective MCQ" },
+            { "id": "ibps_po_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: IBPS PO Prelims and Mains | Subject: English Language | Topic: Reading comprehension, Para jumbles, Cloze test, Error detection, Sentence improvement, Fill in the blanks, Word usage | Exam style: objective MCQ" },
+            { "id": "ibps_po_di", "title": "Data Analysis & Interpretation", "categoryPrompt": "Indian government exam preparation | Exam: IBPS PO Mains | Subject: Data Analysis and Interpretation | Topic: Bar graph, Line graph, Pie chart, Tabular DI, Mixed DI, Caselet DI, Data sufficiency | Exam style: objective MCQ" },
+            { "id": "ibps_po_banking_awareness", "title": "Banking & Economy Awareness", "categoryPrompt": "Indian government exam preparation | Exam: IBPS PO Mains | Subject: General/Economy/Banking Awareness | Topic: RBI monetary policy, Banking system, Financial inclusion, SEBI, Insurance, Union Budget, Economic terms, Current banking affairs | Exam style: objective MCQ" },
+            { "id": "ibps_po_computer", "title": "Computer Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: IBPS PO Mains | Subject: Computer Aptitude | Topic: Computer fundamentals, MS Office, Internet, Networking, DBMS basics, Input-output devices, Number system, Coding logic | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "sbi_po",
+          "title": "SBI PO",
+          "subtitle": "Prelims + Mains prep",
+          "topics": [
+            { "id": "sbi_po_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: SBI PO Prelims and Mains | Subject: Quantitative Aptitude | Topic: High-level DI, Number series, Quadratic equations, Arithmetic problems, Approximation | Exam style: objective MCQ" },
+            { "id": "sbi_po_reasoning", "title": "Reasoning Ability", "categoryPrompt": "Indian government exam preparation | Exam: SBI PO Prelims and Mains | Subject: Reasoning | Topic: High-level puzzles, Seating arrangement, Syllogism, Coding-decoding, Direction test, Data sufficiency | Exam style: objective MCQ" },
+            { "id": "sbi_po_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: SBI PO Prelims and Mains | Subject: English | Topic: Reading comprehension, Vocabulary, Error correction, Para jumbles, Sentence rearrangement, Cloze test | Exam style: objective MCQ" },
+            { "id": "sbi_po_di", "title": "Data Interpretation", "categoryPrompt": "Indian government exam preparation | Exam: SBI PO Mains | Subject: Data Analysis and Interpretation | Topic: Advanced DI sets, Caselet-based DI, Mixed graphs, Data comparison | Exam style: objective MCQ" },
+            { "id": "sbi_po_ga", "title": "Banking/Economy/Financial Awareness", "categoryPrompt": "Indian government exam preparation | Exam: SBI PO Mains | Subject: General/Economy/Banking Awareness | Topic: SBI history, RBI policies, Budget highlights, Economic indicators, Financial markets, Banking regulations, Current affairs | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "ibps_clerk",
+          "title": "IBPS Clerk",
+          "subtitle": "Prelims + Mains prep",
+          "topics": [
+            { "id": "ibps_clerk_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: IBPS Clerk Prelims and Mains | Subject: English Language | Topic: Reading comprehension, Fill in the blanks, Error spotting, Para jumbles, Sentence correction, Vocabulary | Exam style: objective MCQ" },
+            { "id": "ibps_clerk_quant", "title": "Numerical Ability", "categoryPrompt": "Indian government exam preparation | Exam: IBPS Clerk Prelims | Subject: Numerical Ability | Topic: Number series, Simplification, Approximation, Data interpretation, Arithmetic topics (Percentage, Profit-Loss, Average, Ratio) | Exam style: objective MCQ" },
+            { "id": "ibps_clerk_reasoning", "title": "Reasoning Ability", "categoryPrompt": "Indian government exam preparation | Exam: IBPS Clerk Prelims | Subject: Reasoning | Topic: Puzzles, Seating arrangement, Syllogism, Inequalities, Blood relations, Alphanumeric series, Coding-Decoding | Exam style: objective MCQ" },
+            { "id": "ibps_clerk_gfa", "title": "General/Financial Awareness", "categoryPrompt": "Indian government exam preparation | Exam: IBPS Clerk Mains | Subject: General and Financial Awareness | Topic: Banking terminology, Financial institutions, Current banking affairs, Static banking GK, RBI, Economy basics | Exam style: objective MCQ" },
+            { "id": "ibps_clerk_computer", "title": "Computer Knowledge", "categoryPrompt": "Indian government exam preparation | Exam: IBPS Clerk Mains | Subject: Computer Knowledge | Topic: Hardware, Software, Operating systems, MS Office, Internet, Networking, Database basics, Input-output | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "sbi_clerk",
+          "title": "SBI Clerk (JA)",
+          "subtitle": "Prelims + Mains prep",
+          "topics": [
+            { "id": "sbi_clerk_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: SBI Clerk Prelims and Mains | Subject: English | Topic: Reading comprehension, Fill in the blanks, Error detection, Cloze test, Para jumbles, Vocabulary | Exam style: objective MCQ" },
+            { "id": "sbi_clerk_quant", "title": "Numerical Ability", "categoryPrompt": "Indian government exam preparation | Exam: SBI Clerk Prelims | Subject: Numerical Ability | Topic: Simplification, Number series, Percentage, Profit-Loss, Average, SI-CI, Time & Work, Speed-Distance, DI tables | Exam style: objective MCQ" },
+            { "id": "sbi_clerk_reasoning", "title": "Reasoning Ability", "categoryPrompt": "Indian government exam preparation | Exam: SBI Clerk Prelims | Subject: Reasoning | Topic: Puzzles, Seating arrangement, Syllogism, Alphanumeric series, Blood relations, Directions, Coding-Decoding | Exam style: objective MCQ" },
+            { "id": "sbi_clerk_gfa", "title": "General/Financial Awareness", "categoryPrompt": "Indian government exam preparation | Exam: SBI Clerk Mains | Subject: General and Financial Awareness | Topic: Current affairs, Banking history, SBI schemes, RBI functions, Indian economy, Financial inclusion, Government schemes | Exam style: objective MCQ" },
+            { "id": "sbi_clerk_computer", "title": "Computer & IT Literacy", "categoryPrompt": "Indian government exam preparation | Exam: SBI Clerk Mains | Subject: Computer and IT Literacy | Topic: Introduction to computers, MS Office, Internet banking, NEFT-RTGS-IMPS, Cyber security, Online transactions | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "rbi_assistant",
+          "title": "RBI Assistant",
+          "subtitle": "Prelims + Mains prep",
+          "topics": [
+            { "id": "rbi_asst_reasoning", "title": "Reasoning Ability", "categoryPrompt": "Indian government exam preparation | Exam: RBI Assistant Prelims and Mains | Subject: Reasoning | Topic: Puzzles, Seating arrangement, Coding-Decoding, Blood relations, Inequalities, Syllogism, Direction sense | Exam style: objective MCQ" },
+            { "id": "rbi_asst_quant", "title": "Numerical Ability", "categoryPrompt": "Indian government exam preparation | Exam: RBI Assistant Prelims | Subject: Numerical Ability | Topic: Number series, Simplification, Arithmetic (Percentage, Ratio, Profit-Loss), DI basics | Exam style: objective MCQ" },
+            { "id": "rbi_asst_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: RBI Assistant Prelims | Subject: English Language | Topic: Reading comprehension, Error detection, Cloze test, Fill in the blanks | Exam style: objective MCQ" },
+            { "id": "rbi_asst_ga", "title": "General Awareness (Mains)", "categoryPrompt": "Indian government exam preparation | Exam: RBI Assistant Mains | Subject: General Awareness | Topic: Current affairs, RBI functions and history, Indian banking system, Financial literacy, Economic terminology, Government schemes | Exam style: objective MCQ" },
+            { "id": "rbi_asst_computer", "title": "Computer Knowledge (Mains)", "categoryPrompt": "Indian government exam preparation | Exam: RBI Assistant Mains | Subject: Computer Knowledge | Topic: Computer hardware/software, MS Office, Internet, Networking, Database, Input-output, Security | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "railways",
+      "title": "Railways",
+      "subtitle": "Railway CBT practice from basics to technical",
+      "fields": [
+        {
+          "id": "rrb_ntpc",
+          "title": "RRB NTPC",
+          "subtitle": "CBT-1 & CBT-2 objective prep",
+          "topics": [
+            { "id": "ntpc_math", "title": "Mathematics", "categoryPrompt": "Indian government exam preparation | Exam: RRB NTPC CBT 1 and 2 | Subject: Mathematics | Topic: Number system, Fractions, LCM-HCF, Ratio-Proportion, Percentage, Profit-Loss, Simple and Compound Interest, Time-Speed-Distance, Time & Work, Geometry, Mensuration, Statistics, Trigonometry, Algebra | Exam style: objective MCQ" },
+            { "id": "ntpc_reasoning", "title": "General Intelligence & Reasoning", "categoryPrompt": "Indian government exam preparation | Exam: RRB NTPC CBT 1 and 2 | Subject: Reasoning | Topic: Analogies, Alphabetical series, Mathematical operations, Syllogism, Jumbling, Venn diagrams, Data sufficiency, Statement-conclusion, Coding-decoding, Blood relations, Directions | Exam style: objective MCQ" },
+            { "id": "ntpc_ga", "title": "General Awareness", "categoryPrompt": "Indian government exam preparation | Exam: RRB NTPC CBT 1 and 2 | Subject: General Awareness | Topic: Current national and international events, Games and sports, India culture, Geography, Economics, History, Indian railway and transport, Polity | Exam style: objective MCQ" },
+            { "id": "ntpc_science", "title": "General Science", "categoryPrompt": "Indian government exam preparation | Exam: RRB NTPC | Subject: General Science | Topic: Physics (Force, Motion, Electricity, Light, Sound), Chemistry (Elements, Reactions, Acids-Bases, Metals), Biology (Human body, Nutrition, Diseases) at 10th level | Exam style: objective MCQ" },
+            { "id": "ntpc_computer", "title": "Computer Awareness", "categoryPrompt": "Indian government exam preparation | Exam: RRB NTPC CBT 2 | Subject: Computer Awareness | Topic: Computer basics, MS Office, Internet and networking, Input-output devices, Operating system, Computer shortcut keys | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "rrb_group_d",
+          "title": "RRB Group D",
+          "subtitle": "CBT objective prep",
+          "topics": [
+            { "id": "groupd_math", "title": "Mathematics", "categoryPrompt": "Indian government exam preparation | Exam: RRB Group D CBT | Subject: Mathematics | Topic: Number system, BODMAS, Decimals, Fractions, LCM-HCF, Ratio, Percentage, Mensuration, Geometry, Trigonometry, Simple and Compound Interest, Profit-Loss | Exam style: objective MCQ" },
+            { "id": "groupd_reasoning", "title": "General Intelligence & Reasoning", "categoryPrompt": "Indian government exam preparation | Exam: RRB Group D CBT | Subject: Reasoning | Topic: Analogies, Alphabetical and number series, Coding and decoding, Syllogism, Jumbling, Venn diagram, Blood relations, Directions | Exam style: objective MCQ" },
+            { "id": "groupd_science", "title": "General Science", "categoryPrompt": "Indian government exam preparation | Exam: RRB Group D CBT | Subject: General Science | Topic: Physics, Chemistry, Life Sciences at class 10 standard | Exam style: objective MCQ" },
+            { "id": "groupd_gk", "title": "General Awareness & Current Affairs", "categoryPrompt": "Indian government exam preparation | Exam: RRB Group D CBT | Subject: General Awareness and Current Affairs | Topic: Science and Technology, Sports, Culture, Personalities, Economics, Politics, Indian railways | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "rrb_je",
+          "title": "RRB JE",
+          "subtitle": "Junior Engineer CBT prep",
+          "topics": [
+            { "id": "je_math", "title": "Mathematics & Reasoning", "categoryPrompt": "Indian government exam preparation | Exam: RRB JE CBT 1 | Subject: Mathematics and Reasoning | Topic: Number systems, Algebra, Geometry, Trigonometry, Statistics, Coding-Decoding, Analogies, Syllogism | Exam style: objective MCQ" },
+            { "id": "je_ga", "title": "General Awareness", "categoryPrompt": "Indian government exam preparation | Exam: RRB JE CBT 1 | Subject: General Awareness | Topic: Current affairs, Indian economy, Railways GK, Science and Technology, Environment | Exam style: objective MCQ" },
+            { "id": "je_civil", "title": "Civil Engineering", "categoryPrompt": "Indian government exam preparation | Exam: RRB JE CBT 2 | Subject: Civil Engineering | Topic: Engineering mechanics, Strength of materials, Concrete technology, Steel structures, Soil mechanics, Fluid mechanics, Surveying, Highway engineering | Exam style: objective MCQ" },
+            { "id": "je_mechanical", "title": "Mechanical Engineering", "categoryPrompt": "Indian government exam preparation | Exam: RRB JE CBT 2 | Subject: Mechanical Engineering | Topic: Engineering mechanics, Thermodynamics, Fluid mechanics, Manufacturing technology, Material science, Machine design | Exam style: objective MCQ" },
+            { "id": "je_electrical", "title": "Electrical Engineering", "categoryPrompt": "Indian government exam preparation | Exam: RRB JE CBT 2 | Subject: Electrical Engineering | Topic: Circuit theory, Electrical machines, Power systems, Control systems, Measurements, Power electronics | Exam style: objective MCQ" },
+            { "id": "je_cs_it", "title": "Computer Science & IT", "categoryPrompt": "Indian government exam preparation | Exam: RRB JE CBT 2 | Subject: Computer Science and IT | Topic: Data structures, Algorithms, DBMS, Operating systems, Computer networks, Programming (C/Java basics), Software engineering | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "state_exams",
+      "title": "State Exams",
+      "subtitle": "State PSC focused prep with local GK coverage",
+      "fields": [
+        {
+          "id": "uppsc",
+          "title": "UPPSC / UPPCS",
+          "subtitle": "UP PCS Prelims objective prep",
+          "topics": [
+            { "id": "uppsc_history", "title": "History & Culture", "categoryPrompt": "Indian government exam preparation | Exam: UPPSC PCS Prelims | Subject: History | Topic: Ancient India, Medieval India, Modern India, Freedom movement, Art & Culture of Uttar Pradesh | Exam style: objective MCQ" },
+            { "id": "uppsc_geography", "title": "Geography", "categoryPrompt": "Indian government exam preparation | Exam: UPPSC PCS Prelims | Subject: Geography | Topic: Physical geography of India and world, Indian rivers, Climate, Soils, Agriculture, Economic geography of UP | Exam style: objective MCQ" },
+            { "id": "uppsc_polity", "title": "Indian Polity & Governance", "categoryPrompt": "Indian government exam preparation | Exam: UPPSC PCS Prelims | Subject: Indian Polity | Topic: Indian Constitution, Fundamental Rights, Directive Principles, Parliament, Judiciary, UP state government and administration | Exam style: objective MCQ" },
+            { "id": "uppsc_economy", "title": "Economy", "categoryPrompt": "Indian government exam preparation | Exam: UPPSC PCS Prelims | Subject: Economy | Topic: Indian economy, Five-year plans, Agriculture, Industries, UP economy, Employment schemes | Exam style: objective MCQ" },
+            { "id": "uppsc_science", "title": "Science & Technology", "categoryPrompt": "Indian government exam preparation | Exam: UPPSC PCS Prelims | Subject: Science and Technology | Topic: General science (Physics, Chemistry, Biology), Technology developments, ISRO, Defence, Computer basics | Exam style: objective MCQ" },
+            { "id": "uppsc_current", "title": "Current Affairs & UP GK", "categoryPrompt": "Indian government exam preparation | Exam: UPPSC PCS Prelims | Subject: Current Affairs and UP General Knowledge | Topic: National-international events, UP districts, UP culture and personalities, UP government schemes, Awards | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "bpsc",
+          "title": "BPSC",
+          "subtitle": "Bihar PCS Prelims objective prep",
+          "topics": [
+            { "id": "bpsc_history", "title": "History & Culture", "categoryPrompt": "Indian government exam preparation | Exam: BPSC Prelims | Subject: History | Topic: Ancient Magadha empires, Nalanda-Vikramsheela, Medieval Bihar, Modern history, Freedom movement with focus on Bihar | Exam style: objective MCQ" },
+            { "id": "bpsc_geography", "title": "Geography", "categoryPrompt": "Indian government exam preparation | Exam: BPSC Prelims | Subject: Geography | Topic: Physical geography of India, Bihar geography (rivers, agriculture, soil, minerals), Economic geography | Exam style: objective MCQ" },
+            { "id": "bpsc_polity", "title": "Indian Polity", "categoryPrompt": "Indian government exam preparation | Exam: BPSC Prelims | Subject: Indian Polity | Topic: Indian Constitution, Parliament, Judiciary, Bihar state administration, Panchayati Raj | Exam style: objective MCQ" },
+            { "id": "bpsc_science", "title": "General Science", "categoryPrompt": "Indian government exam preparation | Exam: BPSC Prelims | Subject: General Science | Topic: Physics, Chemistry, Biology concepts (10+2 level), Science in everyday life, Health and nutrition | Exam style: objective MCQ" },
+            { "id": "bpsc_bihar_gk", "title": "Bihar Special GK", "categoryPrompt": "Indian government exam preparation | Exam: BPSC Prelims | Subject: Bihar Special General Knowledge | Topic: Bihar districts, economy, culture, tribal communities, important personalities, government schemes, state awards | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "mppsc",
+          "title": "MPPSC",
+          "subtitle": "Madhya Pradesh PCS Prelims prep",
+          "topics": [
+            { "id": "mppsc_history", "title": "History & Culture of MP", "categoryPrompt": "Indian government exam preparation | Exam: MPPSC State Service Prelims | Subject: History and Culture | Topic: MP history, prehistoric sites, Medieval dynasties in MP, Freedom movement in MP, MP cultural heritage and tribal culture | Exam style: objective MCQ" },
+            { "id": "mppsc_geography", "title": "Geography & Environment", "categoryPrompt": "Indian government exam preparation | Exam: MPPSC State Service Prelims | Subject: Geography and Environment | Topic: MP geography (rivers, forests, wildlife), Physical features of India, Environmental issues, National parks and sanctuaries in MP | Exam style: objective MCQ" },
+            { "id": "mppsc_polity", "title": "Indian Polity & MP Governance", "categoryPrompt": "Indian government exam preparation | Exam: MPPSC State Service Prelims | Subject: Indian Polity and MP Governance | Topic: Constitution, Parliament, MP legislature and administration, Local bodies, MP political history | Exam style: objective MCQ" },
+            { "id": "mppsc_economy", "title": "Economy & Agriculture", "categoryPrompt": "Indian government exam preparation | Exam: MPPSC State Service Prelims | Subject: Economy and Agriculture | Topic: Indian economic planning, MP agriculture (soybean, wheat, cotton), Industries in MP, Employment schemes | Exam style: objective MCQ" },
+            { "id": "mppsc_current", "title": "Current Affairs & MP GK", "categoryPrompt": "Indian government exam preparation | Exam: MPPSC State Service Prelims | Subject: Current Affairs and MP General Knowledge | Topic: MP government schemes, MP sports, Important personalities of MP, National current events | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "tnpsc",
+          "title": "TNPSC",
+          "subtitle": "Tamil Nadu PSC Group exam prep",
+          "topics": [
+            { "id": "tnpsc_history", "title": "History of Tamil Nadu", "categoryPrompt": "Indian government exam preparation | Exam: TNPSC Group exams | Subject: History | Topic: Dravidian history, Sangam age, Chola dynasty, Vijayanagara, British period in Tamil Nadu, Freedom movement in TN, Tamil culture and heritage | Exam style: objective MCQ" },
+            { "id": "tnpsc_geography", "title": "Geography", "categoryPrompt": "Indian government exam preparation | Exam: TNPSC Group exams | Subject: Geography | Topic: Physical geography of Tamil Nadu (rivers, climate, soil), India's geographical features, Western Ghats, Economy of TN | Exam style: objective MCQ" },
+            { "id": "tnpsc_polity", "title": "Indian Polity & TN Administration", "categoryPrompt": "Indian government exam preparation | Exam: TNPSC Group exams | Subject: Indian Polity | Topic: Indian Constitution, Parliament, TN state administration, Tamil Nadu government structure, Panchayati Raj | Exam style: objective MCQ" },
+            { "id": "tnpsc_economy", "title": "Economy", "categoryPrompt": "Indian government exam preparation | Exam: TNPSC Group exams | Subject: Economy | Topic: Indian economy, Tamil Nadu economy (industry, agriculture, IT sector), Economic planning, Government schemes for TN | Exam style: objective MCQ" },
+            { "id": "tnpsc_tamil", "title": "Tamil Language & Literature", "categoryPrompt": "Indian government exam preparation | Exam: TNPSC Group exams | Subject: Tamil Language and Culture | Topic: Tamil grammar basics, Tamil literature (Thirukkural, Sangam literature), Tamil culture, Tamil Nadu personalities | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "rpsc",
+          "title": "RPSC (Rajasthan PSC)",
+          "subtitle": "RAS Prelims objective prep",
+          "topics": [
+            { "id": "rpsc_history", "title": "History & Culture of Rajasthan", "categoryPrompt": "Indian government exam preparation | Exam: RPSC RAS Prelims | Subject: History and Culture | Topic: Rajputana history, Medieval Rajasthan, Freedom movement in Rajasthan, Forts and palaces, Folk arts, Melas and festivals of Rajasthan | Exam style: objective MCQ" },
+            { "id": "rpsc_geography", "title": "Geography of Rajasthan", "categoryPrompt": "Indian government exam preparation | Exam: RPSC RAS Prelims | Subject: Geography | Topic: Physical geography of Rajasthan (Thar Desert, Aravalli), Rivers, Climate, Natural vegetation, Minerals, Agriculture in Rajasthan | Exam style: objective MCQ" },
+            { "id": "rpsc_polity", "title": "Indian Polity & Rajasthan Admin", "categoryPrompt": "Indian government exam preparation | Exam: RPSC RAS Prelims | Subject: Polity | Topic: Indian Constitution, Parliament, Rajasthan state administration and legislature, Local bodies in Rajasthan | Exam style: objective MCQ" },
+            { "id": "rpsc_economy", "title": "Economy & Agriculture", "categoryPrompt": "Indian government exam preparation | Exam: RPSC RAS Prelims | Subject: Economy | Topic: Indian economic planning, Rajasthan economy (agriculture, mining, tourism), Rajasthan government schemes | Exam style: objective MCQ" },
+            { "id": "rpsc_current", "title": "Current Affairs & Rajasthan GK", "categoryPrompt": "Indian government exam preparation | Exam: RPSC RAS Prelims | Subject: Current Affairs and Rajasthan GK | Topic: Rajasthan government initiatives, National current events, Rajasthan tourism, Important personalities of Rajasthan | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "defence_exams",
+      "title": "Defence Exams",
+      "subtitle": "Officer and Agniveer written exam preparation",
+      "fields": [
+        {
+          "id": "nda",
+          "title": "NDA",
+          "subtitle": "Mathematics + GAT objective prep",
+          "topics": [
+            { "id": "nda_algebra", "title": "Mathematics – Algebra & Matrices", "categoryPrompt": "Indian government exam preparation | Exam: NDA Written Exam | Subject: Mathematics | Topic: Sets, Relations and Functions, Complex numbers, Sequences and Series, Permutation-Combination, Binomial theorem, Logarithms, Matrices and Determinants | Exam style: objective MCQ" },
+            { "id": "nda_calculus", "title": "Mathematics – Calculus & Trigonometry", "categoryPrompt": "Indian government exam preparation | Exam: NDA Written Exam | Subject: Mathematics | Topic: Trigonometric functions and identities, Inverse trigonometry, Limits and Continuity, Differentiation, Integration, Differential equations, Application of derivatives | Exam style: objective MCQ" },
+            { "id": "nda_stats", "title": "Mathematics – Statistics & Vectors", "categoryPrompt": "Indian government exam preparation | Exam: NDA Written Exam | Subject: Mathematics | Topic: Statistics (Mean, Median, Mode, Standard deviation), Probability, Vectors, Analytical geometry (2D and 3D) | Exam style: objective MCQ" },
+            { "id": "nda_physics", "title": "GAT – Physics", "categoryPrompt": "Indian government exam preparation | Exam: NDA GAT General Ability Test | Subject: Physics | Topic: Physical properties and states of matter, Motion, Gravity, Work and Energy, Waves and Sound, Heat, Light, Electricity and Magnetism, Space exploration basics | Exam style: objective MCQ" },
+            { "id": "nda_chemistry", "title": "GAT – Chemistry", "categoryPrompt": "Indian government exam preparation | Exam: NDA GAT General Ability Test | Subject: Chemistry | Topic: Physical and chemical changes, Elements and compounds, Mixtures, Atomic structure, Acids-Bases-Salts, Metals and non-metals, Carbon compounds, Fertilizers, Food and nutrition | Exam style: objective MCQ" },
+            { "id": "nda_history_gat", "title": "GAT – History & Freedom Movement", "categoryPrompt": "Indian government exam preparation | Exam: NDA GAT General Ability Test | Subject: History | Topic: Broad history of India, Freedom struggle, Gandhi and other leaders, Post-independence India, World wars and important world events | Exam style: objective MCQ" },
+            { "id": "nda_geography_gat", "title": "GAT – Geography", "categoryPrompt": "Indian government exam preparation | Exam: NDA GAT General Ability Test | Subject: Geography | Topic: Earth and atmosphere, Continents and oceans, Indian rivers and mountains, Climate, Natural vegetation, Important world geographical facts | Exam style: objective MCQ" },
+            { "id": "nda_english_gat", "title": "GAT – English Language", "categoryPrompt": "Indian government exam preparation | Exam: NDA GAT General Ability Test | Subject: English | Topic: Grammar (tenses, voice, narration), Comprehension, Vocabulary (synonyms, antonyms), Fill in the blanks, Sentence correction | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "cds",
+          "title": "CDS",
+          "subtitle": "Objective written exam prep",
+          "topics": [
+            { "id": "cds_english", "title": "English", "categoryPrompt": "Indian government exam preparation | Exam: CDS Combined Defence Services | Subject: English | Topic: Spotting errors, Sentence improvement, Synonyms, Antonyms, Reading comprehension, Ordering of sentences, Fill in the blanks | Exam style: objective MCQ" },
+            { "id": "cds_gk_history", "title": "GK – History & Polity", "categoryPrompt": "Indian government exam preparation | Exam: CDS General Knowledge paper | Subject: History and Polity | Topic: Ancient, Medieval, Modern Indian history, Freedom movement, Indian Constitution, Parliament, Judiciary | Exam style: objective MCQ" },
+            { "id": "cds_gk_geography", "title": "GK – Geography & Environment", "categoryPrompt": "Indian government exam preparation | Exam: CDS General Knowledge paper | Subject: Geography and Environment | Topic: Physical geography, Indian geography, Climate, Soils, Rivers, Economic geography, Environment and ecology | Exam style: objective MCQ" },
+            { "id": "cds_gk_economy", "title": "GK – Economy & Science", "categoryPrompt": "Indian government exam preparation | Exam: CDS General Knowledge paper | Subject: Economy and Science | Topic: Indian economy, Five-year plans, General science (Physics, Chemistry, Biology), Defence technology, Current affairs | Exam style: objective MCQ" },
+            { "id": "cds_math", "title": "Elementary Mathematics", "categoryPrompt": "Indian government exam preparation | Exam: CDS Mathematics paper | Subject: Elementary Mathematics | Topic: Arithmetic (Number system, Fractions, HCF-LCM, Decimal, Percentage, Ratio, Profit-Loss, SI-CI), Algebra, Geometry, Mensuration, Trigonometry, Statistics | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "afcat",
+          "title": "AFCAT",
+          "subtitle": "Online objective exam prep",
+          "topics": [
+            { "id": "afcat_verbal", "title": "Verbal Ability", "categoryPrompt": "Indian government exam preparation | Exam: AFCAT Air Force Common Admission Test | Subject: Verbal Ability in English | Topic: Reading comprehension, Error detection, Sentence completion, Vocabulary (synonyms, antonyms, idioms), Fill in the blanks | Exam style: objective MCQ" },
+            { "id": "afcat_reasoning", "title": "Reasoning & Military Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: AFCAT Air Force Common Admission Test | Subject: Reasoning and Military Aptitude Test | Topic: Spatial reasoning, Pattern recognition, Rotating shapes, Series, Analogies, Odd one out, Direction sense | Exam style: objective MCQ" },
+            { "id": "afcat_numerical", "title": "Numerical Ability", "categoryPrompt": "Indian government exam preparation | Exam: AFCAT Air Force Common Admission Test | Subject: Numerical Ability | Topic: Decimal fractions, Time and Work, Average, Profit-Loss, Percentage, Simple Equations, Ratio-Proportion | Exam style: objective MCQ" },
+            { "id": "afcat_ga", "title": "General Awareness", "categoryPrompt": "Indian government exam preparation | Exam: AFCAT Air Force Common Admission Test | Subject: General Awareness | Topic: History, Geography, Civics, Environment, Basic science, Current affairs, Indian Air Force history and achievements, Defence technology | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "agniveer",
+          "title": "Agniveer",
+          "subtitle": "Army, Navy & Airforce written prep",
+          "topics": [
+            { "id": "agniveer_math", "title": "Mathematics (Army)", "categoryPrompt": "Indian government exam preparation | Exam: Agniveer Army Soldier GD/Technical | Subject: Mathematics | Topic: Number system, LCM-HCF, Percentage, Profit-Loss, Ratio, Time-Speed-Distance, Geometry, Mensuration, Trigonometry, Statistics | Exam style: objective MCQ" },
+            { "id": "agniveer_science", "title": "General Science (Army)", "categoryPrompt": "Indian government exam preparation | Exam: Agniveer Army Soldier Technical | Subject: General Science | Topic: Physics (Electricity, Mechanics, Optics), Chemistry (Elements, Reactions), Biology (Cell theory, Human body, Diseases) | Exam style: objective MCQ" },
+            { "id": "agniveer_gk_army", "title": "GK & Current Affairs (Army)", "categoryPrompt": "Indian government exam preparation | Exam: Agniveer Army Soldier GD | Subject: General Knowledge and Current Affairs | Topic: India history, Geography, Polity, Defence awareness, Sports, Current national events | Exam style: objective MCQ" },
+            { "id": "agniveer_navy_aa", "title": "Science & Math (Navy AA)", "categoryPrompt": "Indian government exam preparation | Exam: Agniveer Navy Artificer Apprentice | Subject: Science and Mathematics | Topic: Physics (Units, Motion, Gravity, Thermodynamics, Electricity), Chemistry (Periodic table, Reactions), Mathematics (Algebra, Trigonometry, Calculus basics) | Exam style: objective MCQ" },
+            { "id": "agniveer_navy_mr", "title": "Science & GK (Navy MR/SSR)", "categoryPrompt": "Indian government exam preparation | Exam: Agniveer Navy MR and SSR | Subject: Science and General Knowledge | Topic: Science basics, GK, Current affairs, Reasoning, English | Exam style: objective MCQ" },
+            { "id": "agniveer_air_physics", "title": "Physics (Airforce)", "categoryPrompt": "Indian government exam preparation | Exam: Agniveer Vayu Airforce | Subject: Physics | Topic: Physical world and measurement, Laws of motion, Work-energy, Gravitation, Thermodynamics, Electrostatics, Current electricity, Electromagnetic waves, Optics | Exam style: objective MCQ" },
+            { "id": "agniveer_air_math", "title": "Mathematics (Airforce)", "categoryPrompt": "Indian government exam preparation | Exam: Agniveer Vayu Airforce | Subject: Mathematics | Topic: Sets and functions, Trigonometry, Algebra, Coordinate geometry, Calculus (limits, derivatives, integration), Mathematical reasoning, Statistics | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "teaching_exams",
+      "title": "Teaching Exams",
+      "subtitle": "Teacher eligibility + recruitment practice tracks",
+      "fields": [
+        {
+          "id": "ctet",
+          "title": "CTET",
+          "subtitle": "Paper-I (Primary) & Paper-II (Upper Primary)",
+          "topics": [
+            { "id": "cdp_1", "title": "Child Development & Pedagogy", "categoryPrompt": "Indian government exam preparation | Exam: CTET Paper I and II | Subject: Child Development and Pedagogy | Topic: Concept of development and growth, Theories of child development (Piaget, Vygotsky), Inclusive education, Learning and pedagogy, Assessment and evaluation, Right to Education | Exam style: objective MCQ" },
+            { "id": "language_1_ctet", "title": "Language-I (Pedagogy)", "categoryPrompt": "Indian government exam preparation | Exam: CTET Paper I and II | Subject: Language I | Topic: Language comprehension, unseen prose, grammar, language pedagogy, reading and writing skills, language acquisition theories | Exam style: objective MCQ" },
+            { "id": "language_2_ctet", "title": "Language-II (Pedagogy)", "categoryPrompt": "Indian government exam preparation | Exam: CTET Paper I and II | Subject: Language II (English or Hindi) | Topic: Comprehension passages, grammar basics, word meanings, sentence formation, language teaching methodology | Exam style: objective MCQ" },
+            { "id": "math_ped_1", "title": "Mathematics & Pedagogy (Paper-I)", "categoryPrompt": "Indian government exam preparation | Exam: CTET Paper I (Class 1-5) | Subject: Mathematics and Pedagogy | Topic: Geometry (shapes), Measurement, Numbers (integers, fractions), Data handling, Patterns, Math pedagogical approaches | Exam style: objective MCQ" },
+            { "id": "evs_ped", "title": "Environmental Studies Pedagogy (Paper-I)", "categoryPrompt": "Indian government exam preparation | Exam: CTET Paper I (Class 1-5) | Subject: Environmental Studies | Topic: Family and friends, Food and shelter, Plants and animals, Water, Travel, Things we make and do, EVS teaching methodology | Exam style: objective MCQ" },
+            { "id": "math_ped_2", "title": "Mathematics (Paper-II Upper Primary)", "categoryPrompt": "Indian government exam preparation | Exam: CTET Paper II (Class 6-8) | Subject: Mathematics | Topic: Number system, Algebra, Ratio and Proportion, Geometry, Statistics, Graphs, Math pedagogy for upper primary level | Exam style: objective MCQ" },
+            { "id": "science_ped_2", "title": "Science Pedagogy (Paper-II)", "categoryPrompt": "Indian government exam preparation | Exam: CTET Paper II (Class 6-8) | Subject: Science | Topic: Food and materials, Living world, Moving things, Natural phenomena, Natural resources, Science teaching methodology | Exam style: objective MCQ" },
+            { "id": "sst_ped_2", "title": "Social Studies Pedagogy (Paper-II)", "categoryPrompt": "Indian government exam preparation | Exam: CTET Paper II (Class 6-8) | Subject: Social Studies | Topic: History (medieval, modern), Geography (India and world), Social and Political Life, Social studies teaching methodology | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "kvs",
+          "title": "KVS TGT / PGT",
+          "subtitle": "Kendriya Vidyalaya Sangathan teacher",
+          "topics": [
+            { "id": "kvs_pedagogy", "title": "Child Psychology & Pedagogy", "categoryPrompt": "Indian government exam preparation | Exam: KVS TGT PGT | Subject: Child Psychology and Pedagogy | Topic: Theories of learning, Child development stages, Inclusive education, Assessment and evaluation, Motivation, Role of teacher | Exam style: objective MCQ" },
+            { "id": "kvs_english", "title": "General English", "categoryPrompt": "Indian government exam preparation | Exam: KVS TGT PGT | Subject: General English | Topic: Comprehension, Grammar (tenses, articles, prepositions, voice, narration), Vocabulary, Sentence correction, One-word substitution | Exam style: objective MCQ" },
+            { "id": "kvs_hindi", "title": "General Hindi", "categoryPrompt": "Indian government exam preparation | Exam: KVS TGT PGT | Subject: General Hindi | Topic: Hindi grammar, comprehension, vocabulary, Hindi literature basics, Sandhi-Samas | Exam style: objective MCQ" },
+            { "id": "kvs_reasoning", "title": "Reasoning & Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: KVS TGT PGT | Subject: Reasoning and Quantitative Aptitude | Topic: Series, Analogy, Classification, Coding-Decoding, Arithmetic problems, Percentage, Average, Profit-Loss | Exam style: objective MCQ" },
+            { "id": "kvs_gk", "title": "General Knowledge & Current Affairs", "categoryPrompt": "Indian government exam preparation | Exam: KVS TGT PGT | Subject: General Knowledge and Current Affairs | Topic: Indian history, Geography, Polity, Science, Awards, Sports, Government schemes, Current events in education | Exam style: objective MCQ" },
+            { "id": "kvs_computer", "title": "Computer Literacy", "categoryPrompt": "Indian government exam preparation | Exam: KVS TGT PGT | Subject: Computer and IT | Topic: MS Office, Internet, E-learning tools, Digital classroom, Educational technology, Cyber safety | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "nvs",
+          "title": "NVS (Navodaya)",
+          "subtitle": "Navodaya Vidyalaya teacher recruitment",
+          "topics": [
+            { "id": "nvs_reasoning", "title": "Reasoning Ability", "categoryPrompt": "Indian government exam preparation | Exam: NVS Navodaya Vidyalaya Staff Selection | Subject: Reasoning | Topic: Logical reasoning, Analogy, Coding-Decoding, Series, Blood relations, Puzzles, Spatial reasoning | Exam style: objective MCQ" },
+            { "id": "nvs_ga", "title": "General Awareness", "categoryPrompt": "Indian government exam preparation | Exam: NVS Navodaya Vidyalaya Staff Selection | Subject: General Awareness | Topic: National and international current events, History, Geography, Indian Polity, Science, Awards | Exam style: objective MCQ" },
+            { "id": "nvs_english", "title": "Language Proficiency (English)", "categoryPrompt": "Indian government exam preparation | Exam: NVS Navodaya Vidyalaya Staff Selection | Subject: English Language | Topic: Comprehension, Grammar, Vocabulary, Error detection, Sentence rearrangement | Exam style: objective MCQ" },
+            { "id": "nvs_pedagogy", "title": "Teaching Aptitude & Pedagogy", "categoryPrompt": "Indian government exam preparation | Exam: NVS Navodaya Vidyalaya Staff Selection | Subject: Teaching Aptitude | Topic: Learning theories, Classroom management, Child psychology, Inclusive education, Assessment techniques, Role of teacher | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "insurance_exams",
+      "title": "Insurance Exams",
+      "subtitle": "Insurance officer exam prep with awareness focus",
+      "fields": [
+        {
+          "id": "lic_aao",
+          "title": "LIC AAO",
+          "subtitle": "Prelims + Mains objective prep",
+          "topics": [
+            { "id": "lic_aao_reasoning", "title": "Reasoning Ability", "categoryPrompt": "Indian government exam preparation | Exam: LIC AAO Prelims and Mains | Subject: Reasoning | Topic: Puzzles, Seating arrangement, Coding-decoding, Blood relations, Syllogism, Inequalities, Input-output machine | Exam style: objective MCQ" },
+            { "id": "lic_aao_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: LIC AAO Prelims and Mains | Subject: Quantitative Aptitude | Topic: Data interpretation, Number series, Simplification, Quadratic equations, Arithmetic (Percentage, Profit-Loss, SI-CI, Time & Work) | Exam style: objective MCQ" },
+            { "id": "lic_aao_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: LIC AAO Prelims | Subject: English Language | Topic: Reading comprehension, Cloze test, Fill in the blanks, Para jumbles, Error detection, Vocabulary | Exam style: objective MCQ" },
+            { "id": "lic_aao_insurance", "title": "Insurance & Financial Market Awareness", "categoryPrompt": "Indian government exam preparation | Exam: LIC AAO Mains | Subject: Insurance and Financial Market Awareness | Topic: Insurance basics, Types of insurance (Life, Health, General), IRDAI regulations, LIC products and history, Capital markets, Banking basics, Current insurance news | Exam style: objective MCQ" },
+            { "id": "lic_aao_gk", "title": "General Knowledge & Current Affairs", "categoryPrompt": "Indian government exam preparation | Exam: LIC AAO Mains | Subject: General Knowledge and Current Affairs | Topic: National and international events, Economy, Government schemes, Awards, Science and Technology | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "lic_ado",
+          "title": "LIC ADO",
+          "subtitle": "Apprentice Development Officer prep",
+          "topics": [
+            { "id": "lic_ado_reasoning", "title": "Reasoning", "categoryPrompt": "Indian government exam preparation | Exam: LIC ADO Prelims | Subject: Reasoning | Topic: Analogy, Series, Coding-Decoding, Blood relations, Direction sense, Logical puzzles | Exam style: objective MCQ" },
+            { "id": "lic_ado_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: LIC ADO Prelims | Subject: Quantitative Aptitude | Topic: Number system, Percentage, Ratio, Profit-Loss, SI-CI, Data interpretation basics | Exam style: objective MCQ" },
+            { "id": "lic_ado_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: LIC ADO Prelims | Subject: English Language | Topic: Comprehension, Vocabulary, Fill in the blanks, Sentence correction | Exam style: objective MCQ" },
+            { "id": "lic_ado_marketing", "title": "Insurance & Marketing Awareness", "categoryPrompt": "Indian government exam preparation | Exam: LIC ADO Mains | Subject: Insurance and Marketing | Topic: Insurance principles, LIC product portfolio, Life insurance concepts, Marketing basics, Sales techniques for insurance | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "niacl_ao",
+          "title": "NIACL AO",
+          "subtitle": "New India Assurance AO prep",
+          "topics": [
+            { "id": "niacl_reasoning", "title": "Reasoning Ability", "categoryPrompt": "Indian government exam preparation | Exam: NIACL AO Prelims and Mains | Subject: Reasoning | Topic: Puzzles, Seating arrangement, Coding-Decoding, Syllogism, Blood relations, Input-output | Exam style: objective MCQ" },
+            { "id": "niacl_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: NIACL AO Prelims and Mains | Subject: Quantitative Aptitude | Topic: Data interpretation, Number series, Arithmetic problems, Simplification | Exam style: objective MCQ" },
+            { "id": "niacl_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: NIACL AO Prelims | Subject: English Language | Topic: Reading comprehension, Cloze test, Error detection, Para jumbles, Vocabulary | Exam style: objective MCQ" },
+            { "id": "niacl_ga", "title": "General Awareness", "categoryPrompt": "Indian government exam preparation | Exam: NIACL AO Mains | Subject: General Awareness | Topic: Current affairs, Economy, Banking, Insurance sector news, IRDAI, Government schemes | Exam style: objective MCQ" },
+            { "id": "niacl_professional", "title": "Professional Knowledge (Insurance)", "categoryPrompt": "Indian government exam preparation | Exam: NIACL AO Mains | Subject: Professional Knowledge | Topic: Principles of insurance, Types of general insurance (Fire, Marine, Motor, Health), Policy conditions, Underwriting basics, Claims process, IRDAI regulations | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "epfo",
+      "title": "EPFO",
+      "subtitle": "Labour law + social security exam drill sets",
+      "fields": [
+        {
+          "id": "epfo_eo_ao",
+          "title": "EPFO EO / AO",
+          "subtitle": "Enforcement/Accounts Officer prep",
+          "topics": [
+            { "id": "labour_law", "title": "Labour Laws & Industrial Relations", "categoryPrompt": "Indian government exam preparation | Exam: EPFO EO AO | Subject: Labour Laws and Industrial Relations | Topic: Employees Provident Fund Act 1952, ESI Act 1948, Minimum Wages Act, Factories Act 1948, Industrial Disputes Act 1947, Maternity Benefit Act, Gratuity Act, Contract Labour Act | Exam style: objective MCQ" },
+            { "id": "social_security_leg", "title": "Social Security Legislation", "categoryPrompt": "Indian government exam preparation | Exam: EPFO EO AO | Subject: Social Security Laws | Topic: EPF schemes, EPS 1995, EDLI scheme 1976, Social security code 2020, National Pension System, PMSBY, PMJJBY | Exam style: objective MCQ" },
+            { "id": "epfo_accounts", "title": "Financial Accounting", "categoryPrompt": "Indian government exam preparation | Exam: EPFO EO AO | Subject: Financial Accounting and Auditing | Topic: Accounting principles, Double entry system, Journal-Ledger-Trial balance, Final accounts, Government accounting, Auditing concepts, Internal audit | Exam style: objective MCQ" },
+            { "id": "epfo_ga", "title": "General English & Awareness", "categoryPrompt": "Indian government exam preparation | Exam: EPFO EO AO | Subject: General English and Awareness | Topic: English comprehension, Grammar, Current affairs, Indian economy, Labour statistics, Computer basics | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "epfo_apfc",
+          "title": "EPFO APFC",
+          "subtitle": "Assistant Provident Fund Commissioner",
+          "topics": [
+            { "id": "apfc_labour_law", "title": "Labour Law & Practice", "categoryPrompt": "Indian government exam preparation | Exam: EPFO APFC | Subject: Labour Law and Practice | Topic: Detailed study of EPF Act, EPS, EDLI, Industrial Disputes Act, Trade Union Act, Contract Labour Act, Building & Construction Workers Act | Exam style: objective MCQ" },
+            { "id": "apfc_finance", "title": "Financial Accounting & Auditing", "categoryPrompt": "Indian government exam preparation | Exam: EPFO APFC | Subject: Financial Accounting and Auditing | Topic: Corporate accounting, Partnership accounts, Government accounting, Auditing standards, Internal control, Revenue recognition | Exam style: objective MCQ" },
+            { "id": "apfc_social_security", "title": "Social Security & Welfare", "categoryPrompt": "Indian government exam preparation | Exam: EPFO APFC | Subject: Social Security and Welfare Schemes | Topic: Social security codes, Welfare schemes for workers, Role of EPFO, International labour organization, ESI benefits, Workers' compensation | Exam style: objective MCQ" },
+            { "id": "apfc_reasoning", "title": "Reasoning & General Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: EPFO APFC | Subject: Reasoning and General Aptitude | Topic: Analytical reasoning, Logical deduction, Data interpretation, Quantitative aptitude, General awareness, Current events | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "capf",
+      "title": "CAPF",
+      "subtitle": "CAPF AC general ability and essay-linked support",
+      "fields": [
+        {
+          "id": "capf_ac",
+          "title": "CAPF AC Paper-I",
+          "subtitle": "General Ability MCQ (250 marks)",
+          "topics": [
+            { "id": "capf_history", "title": "History", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: History | Topic: Indian history (Ancient, Medieval, Modern), Freedom movement, Post-independence India, World history highlights | Exam style: objective MCQ" },
+            { "id": "capf_polity", "title": "Indian Polity & Constitution", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: Indian Polity | Topic: Indian Constitution, Fundamental Rights and Duties, Directive Principles, Parliament, Judiciary, Federal structure, Constitutional amendments | Exam style: objective MCQ" },
+            { "id": "capf_geography", "title": "Geography", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: Geography | Topic: Physical geography, Indian rivers and mountains, Climate and monsoon, Economic geography, Map-based questions | Exam style: objective MCQ" },
+            { "id": "capf_economy", "title": "Economy & Development", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: Economy | Topic: Indian economic planning, Poverty and employment, Banking system, Budget, Government schemes, Foreign trade | Exam style: objective MCQ" },
+            { "id": "capf_current", "title": "Current Events & Security", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: Current Events and Security Issues | Topic: National and international current events, Internal security, Terrorism, Naxalism, Border issues, Cyber security, Defence news | Exam style: objective MCQ" },
+            { "id": "capf_science", "title": "Science & Technology", "categoryPrompt": "Indian government exam preparation | Exam: CAPF Assistant Commandant Paper I | Subject: Science and Technology | Topic: General science, Defence technology, Space research, Biotechnology, Computer basics, IT developments | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "police_exams",
+      "title": "Police Exams",
+      "subtitle": "Police written exam sets for SI and constable",
+      "fields": [
+        {
+          "id": "si_exam",
+          "title": "Sub-Inspector (SI)",
+          "subtitle": "State Police SI written prep",
+          "topics": [
+            { "id": "si_reasoning", "title": "Reasoning Ability", "categoryPrompt": "Indian government exam preparation | Exam: Police Sub Inspector written exam | Subject: Reasoning | Topic: Series, Analogy, Coding-Decoding, Blood relations, Direction sense, Sitting arrangement, Logical Venn diagrams, Syllogism | Exam style: objective MCQ" },
+            { "id": "si_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: Police Sub Inspector written exam | Subject: Quantitative Aptitude | Topic: Number system, Percentage, Profit-Loss, Ratio, Time-Work, Speed-Distance, Geometry, Mensuration | Exam style: objective MCQ" },
+            { "id": "si_gk", "title": "General Knowledge", "categoryPrompt": "Indian government exam preparation | Exam: Police Sub Inspector written exam | Subject: General Knowledge | Topic: History, Geography, Indian Polity, Science, Technology, Current affairs, Sports, National awards | Exam style: objective MCQ" },
+            { "id": "si_law", "title": "Basic Law & Constitution", "categoryPrompt": "Indian government exam preparation | Exam: Police Sub Inspector written exam | Subject: Basic Law and Constitution | Topic: Indian Penal Code (IPC), Code of Criminal Procedure (CrPC), Indian Evidence Act, IT Act, Police Act, Constitutional provisions related to law enforcement | Exam style: objective MCQ" },
+            { "id": "si_english", "title": "English / Hindi Language", "categoryPrompt": "Indian government exam preparation | Exam: Police Sub Inspector written exam | Subject: English and Hindi Language | Topic: Grammar, Comprehension, Vocabulary, Error detection, Fill in the blanks | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "constable_exam",
+          "title": "Constable (Written)",
+          "subtitle": "State Police Constable written prep",
+          "topics": [
+            { "id": "constable_gk", "title": "General Knowledge", "categoryPrompt": "Indian government exam preparation | Exam: Police Constable written exam | Subject: General Knowledge | Topic: History, Geography, Polity, Science, Sports, Awards, Current national events, State-specific GK | Exam style: objective MCQ" },
+            { "id": "constable_reasoning", "title": "Reasoning & Numerical Ability", "categoryPrompt": "Indian government exam preparation | Exam: Police Constable written exam | Subject: Reasoning and Numerical Ability | Topic: Simple arithmetic, Number series, Analogy, Odd one out, Direction sense, Coding basics | Exam style: objective MCQ" },
+            { "id": "constable_science", "title": "General Science", "categoryPrompt": "Indian government exam preparation | Exam: Police Constable written exam | Subject: General Science | Topic: Basic Physics (Force, Electricity, Light), Basic Chemistry (Acids-Bases, Elements), Basic Biology (Human body, Diseases) at class 10 level | Exam style: objective MCQ" },
+            { "id": "constable_computer", "title": "Computer Awareness", "categoryPrompt": "Indian government exam preparation | Exam: Police Constable written exam | Subject: Computer Awareness | Topic: Computer basics, Internet, Cyber crime awareness, MS Office basics, Input-output devices | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "delhi_police_si",
+          "title": "Delhi Police / SSC CPO",
+          "subtitle": "ASI/SI Delhi Police & CPO prep",
+          "topics": [
+            { "id": "dp_reasoning", "title": "Reasoning", "categoryPrompt": "Indian government exam preparation | Exam: Delhi Police SI and SSC CPO | Subject: Reasoning | Topic: Analogy, Series, Coding-Decoding, Blood relations, Odd one out, Matrix, Venn diagram, Direction sense, Syllogism | Exam style: objective MCQ" },
+            { "id": "dp_quant", "title": "Quantitative Aptitude", "categoryPrompt": "Indian government exam preparation | Exam: Delhi Police SI and SSC CPO | Subject: Quantitative Aptitude | Topic: Number system, Percentage, Ratio, Time-Work, Speed-Distance, Algebra, Trigonometry, Geometry, Statistics | Exam style: objective MCQ" },
+            { "id": "dp_english", "title": "English Language", "categoryPrompt": "Indian government exam preparation | Exam: Delhi Police SI and SSC CPO Paper II | Subject: English | Topic: Reading comprehension, Error spotting, Sentence improvement, Fill in the blanks, Synonyms, Antonyms, Para jumbles | Exam style: objective MCQ" },
+            { "id": "dp_gk", "title": "General Awareness", "categoryPrompt": "Indian government exam preparation | Exam: Delhi Police SI and SSC CPO | Subject: General Awareness | Topic: History, Geography, Indian Polity, Science, Current affairs, Sports, Awards, Computer basics, Delhi-specific GK | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "rbi_finance",
+      "title": "RBI / Finance",
+      "subtitle": "Regulatory + development finance exam pathway",
+      "fields": [
+        {
+          "id": "rbi_grade_b",
+          "title": "RBI Grade B",
+          "subtitle": "Phase-I & Phase-II objective prep",
+          "topics": [
+            { "id": "rbi_ga", "title": "General Awareness (Phase-I)", "categoryPrompt": "Indian government exam preparation | Exam: RBI Grade B Phase I | Subject: General Awareness | Topic: Banking and financial awareness, RBI functions and history, Monetary policy, SEBI, IRDAI, NPA, Financial inclusion, Current economic affairs, Union Budget | Exam style: objective MCQ" },
+            { "id": "rbi_english", "title": "English Language (Phase-I)", "categoryPrompt": "Indian government exam preparation | Exam: RBI Grade B Phase I | Subject: English Language | Topic: Reading comprehension (economy/banking passages), Error detection, Vocabulary, Para jumbles, Sentence completion | Exam style: objective MCQ" },
+            { "id": "rbi_quant_reasoning", "title": "Quant & Reasoning (Phase-I)", "categoryPrompt": "Indian government exam preparation | Exam: RBI Grade B Phase I | Subject: Quantitative Aptitude and Reasoning | Topic: Data interpretation, Number series, Puzzles, Seating arrangement, Syllogism, Inequalities, Arithmetic problems | Exam style: objective MCQ" },
+            { "id": "rbi_esi", "title": "Economic & Social Issues (Phase-II)", "categoryPrompt": "Indian government exam preparation | Exam: RBI Grade B Phase II Paper II | Subject: Economic and Social Issues | Topic: Indian economy, Agriculture and food management, Monetary and fiscal policy, Inflation, Poverty, Employment, Social sector, Globalisation, Economic reforms | Exam style: objective MCQ" },
+            { "id": "rbi_finance_mgmt", "title": "Finance & Management (Phase-II)", "categoryPrompt": "Indian government exam preparation | Exam: RBI Grade B Phase II Paper III | Subject: Finance and Management | Topic: Financial system in India, Capital markets, SEBI regulations, RBI regulations, Risk management, Balance sheet analysis, Management basics, Leadership | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "sebi_grade_a",
+          "title": "SEBI Grade A",
+          "subtitle": "Securities Exchange Board officer prep",
+          "topics": [
+            { "id": "sebi_ga", "title": "General Awareness (Phase-I)", "categoryPrompt": "Indian government exam preparation | Exam: SEBI Grade A Officer Phase I | Subject: General Awareness | Topic: Current affairs, Economy, Capital markets, Financial institutions, Government schemes, International organizations, Awards | Exam style: objective MCQ" },
+            { "id": "sebi_english", "title": "English & Reasoning (Phase-I)", "categoryPrompt": "Indian government exam preparation | Exam: SEBI Grade A Officer Phase I | Subject: English and Reasoning | Topic: Reading comprehension, Grammar, Logical reasoning, Puzzles, Verbal ability | Exam style: objective MCQ" },
+            { "id": "sebi_securities_law", "title": "Securities Law & Capital Markets (Phase-II)", "categoryPrompt": "Indian government exam preparation | Exam: SEBI Grade A Officer Phase II | Subject: Securities Law and Capital Markets | Topic: SEBI Act, Companies Act, Securities Contracts Act, FEMA, Insider trading regulations, Mutual funds, Stock exchange operations, Derivatives, Debentures | Exam style: objective MCQ" },
+            { "id": "sebi_finance", "title": "Finance & Accounts (Phase-II)", "categoryPrompt": "Indian government exam preparation | Exam: SEBI Grade A Officer Phase II | Subject: Finance and Accounts | Topic: Financial accounting, Corporate finance, Financial statements analysis, Valuation methods, Mergers and acquisitions, Portfolio management | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "nabard_grade_ab",
+          "title": "NABARD Grade A / B",
+          "subtitle": "National Bank Agriculture & Rural Dev",
+          "topics": [
+            { "id": "nabard_reasoning", "title": "Reasoning & Quant (Phase-I)", "categoryPrompt": "Indian government exam preparation | Exam: NABARD Grade A and B Phase I | Subject: Reasoning and Quantitative Aptitude | Topic: Puzzles, Seating arrangement, Blood relations, DI, Number series, Arithmetic, Coding-Decoding | Exam style: objective MCQ" },
+            { "id": "nabard_english", "title": "English Language (Phase-I)", "categoryPrompt": "Indian government exam preparation | Exam: NABARD Grade A and B Phase I | Subject: English Language | Topic: Reading comprehension, Error detection, Vocabulary, Sentence rearrangement, Cloze test | Exam style: objective MCQ" },
+            { "id": "nabard_agri", "title": "Agriculture & Rural Development (ARD)", "categoryPrompt": "Indian government exam preparation | Exam: NABARD Grade A Phase II | Subject: Agriculture and Rural Development | Topic: Indian agriculture overview, Crop production systems, Irrigation, Farm credit, Cooperative movement, Rural development schemes, NABARD history and role, Micro-finance, Self-help groups | Exam style: objective MCQ" },
+            { "id": "nabard_dev_banking", "title": "Development Banking & Economic Issues", "categoryPrompt": "Indian government exam preparation | Exam: NABARD Grade A Phase II | Subject: Development Banking and Economic Issues | Topic: Development banking concepts, Rural finance, Priority sector lending, Financial inclusion, Microfinance institutions, Government schemes for rural India, Indian economic policies | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "technical_jobs",
+      "title": "GATE / Tech Govt Jobs",
+      "subtitle": "GATE prep (CS, CE, EE, ME, ECE) and technical recruitment",
+      "fields": [
+        {
+          "id": "gate_cs",
+          "title": "GATE CS / IT",
+          "subtitle": "Computer Science & IT – full syllabus",
+          "topics": [
+            { "id": "gate_cs_engg_math", "title": "Engineering Mathematics", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Engineering Mathematics | Topic: Linear Algebra (matrices, eigenvalues), Calculus (limits, differentiation, integration), Discrete Mathematics (set theory, relations, functions, combinatorics, graph theory), Probability and Statistics, Number theory | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_digital_logic", "title": "Digital Logic", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Digital Logic | Topic: Boolean algebra, Minimization (K-map, Quine-McCluskey), Logic gates, Combinational circuits (adder, multiplexer, encoder, decoder), Sequential circuits (flip-flops, counters, shift registers), Number systems and codes | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_coa", "title": "Computer Organisation & Architecture", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Computer Organisation and Architecture | Topic: Machine instructions and addressing modes, ALU and data-path, Control unit, Instruction level parallelism, Pipelining (hazards, forwarding), Memory hierarchy (cache, virtual memory, DRAM), I/O interface, Performance analysis | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_pds", "title": "Programming & Data Structures", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Programming and Data Structures | Topic: C programming (pointers, recursion, structures), Arrays and strings, Linked lists, Stacks and queues, Trees (BST, AVL, B-trees, heaps), Graphs (representation, BFS, DFS), Hashing techniques | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_algorithms", "title": "Algorithms", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Algorithms | Topic: Asymptotic analysis (Big-O, Omega, Theta), Sorting (merge sort, quick sort, heap sort), Searching, Divide and conquer, Dynamic programming, Greedy algorithms, Graph algorithms (Dijkstra, Kruskal, Prim, Floyd-Warshall), P, NP, and NP-Complete problems | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_toc", "title": "Theory of Computation", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Theory of Computation | Topic: Regular languages and finite automata (DFA, NFA, regular expressions), Context-free grammars and pushdown automata, Turing machines, Decidability, Halting problem, Chomsky hierarchy, Undecidability and reducibility | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_compiler", "title": "Compiler Design", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Compiler Design | Topic: Lexical analysis (tokenisation, DFA for lexer), Syntax analysis (LL parsers, LR parsers, LALR), Semantic analysis, Syntax-directed translation, Intermediate code generation, Code optimisation, Runtime environments, Symbol table | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_os", "title": "Operating Systems", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Operating Systems | Topic: Processes and threads, Process scheduling algorithms (FCFS, SJF, Round Robin, Priority), Synchronisation (semaphores, monitors, deadlock detection and avoidance), Memory management (paging, segmentation, virtual memory, page replacement algorithms), File systems, I/O systems | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_dbms", "title": "Databases (DBMS)", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Databases | Topic: ER model, Relational model and algebra, SQL (joins, subqueries, aggregation, views), Normalisation (1NF to BCNF, 3NF), Transaction management and ACID properties, Concurrency control (2PL, timestamp), Recovery, Indexing and B+ trees, Query optimisation | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_cn", "title": "Computer Networks", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: Computer Networks | Topic: OSI and TCP/IP models, Physical layer (encoding, modulation), Data link layer (framing, error detection, MAC protocols, Ethernet), Network layer (IP addressing, subnetting, CIDR, routing algorithms, ICMP), Transport layer (TCP, UDP, congestion control, flow control), Application layer (HTTP, DNS, SMTP, FTP), Network security basics | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_cs_aptitude", "title": "General Aptitude", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Computer Science and IT | Subject: General Aptitude | Topic: Verbal Ability (English grammar, sentence correction, para jumbles, reading comprehension), Numerical Ability (arithmetic operations, data interpretation, sequences, word problems) | Exam style: GATE-style objective and numerical answer type" }
+          ]
+        },
+        {
+          "id": "gate_ece",
+          "title": "GATE ECE",
+          "subtitle": "Electronics & Communication Engineering",
+          "topics": [
+            { "id": "gate_ece_math", "title": "Engineering Mathematics", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Electronics and Communication Engineering | Subject: Engineering Mathematics | Topic: Linear algebra, Calculus (differential and integral), Differential equations, Complex analysis, Probability and statistics, Numerical methods | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ece_networks", "title": "Network Theory & Signals", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE ECE | Subject: Network Theory and Signals and Systems | Topic: KVL, KCL, Thevenin/Norton theorem, Network functions, Laplace transform, Z-transform, Fourier series, Fourier transform, Continuous and discrete time signals | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ece_devices", "title": "Electronic Devices & Circuits", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE ECE | Subject: Electronic Devices and Analog Circuits | Topic: Semiconductor devices (diodes, BJT, MOSFET, JFET), Biasing, Amplifiers (small signal models), Op-amp applications, Feedback and stability, Oscillators, Filters | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ece_digital", "title": "Digital Circuits", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE ECE | Subject: Digital Circuits | Topic: Boolean algebra, Combinational circuits, Sequential circuits, ADC/DAC, Memory elements, Microprocessor/microcontroller basics | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ece_control", "title": "Control Systems", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE ECE | Subject: Control Systems | Topic: Transfer functions, Block diagram reduction, Signal flow graph, Mason's gain formula, Time response, Stability (Routh-Hurwitz, Bode plots, Nyquist), Root locus, State space analysis | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ece_comm", "title": "Communications", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE ECE | Subject: Communications | Topic: Random processes, AM/FM/PM modulation, Sampling theorem, Digital modulation (ASK, FSK, PSK, QAM), Information theory, Channel capacity, Error control coding, Spread spectrum | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ece_em", "title": "Electromagnetics", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE ECE | Subject: Electromagnetics | Topic: Vector calculus, Maxwell's equations, Electrostatics, Magnetostatics, Electromagnetic wave propagation, Transmission lines, Waveguides, Antennas | Exam style: GATE-style objective and numerical answer type" }
+          ]
+        },
+        {
+          "id": "gate_me",
+          "title": "GATE ME",
+          "subtitle": "Mechanical Engineering full syllabus",
+          "topics": [
+            { "id": "gate_me_math", "title": "Engineering Mathematics", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Mechanical Engineering | Subject: Engineering Mathematics | Topic: Linear algebra, Calculus, Differential equations, Complex variables, Probability and statistics, Numerical methods | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_me_mechanics", "title": "Applied Mechanics & Design", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE ME | Subject: Applied Mechanics and Design | Topic: Engineering mechanics (statics and dynamics), Strength of materials (stress, strain, bending, torsion), Theory of machines (kinematics, vibration, gears, cams), Machine design (failure theories, fatigue) | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_me_thermo", "title": "Thermal-Fluid Sciences", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE ME | Subject: Fluid Mechanics and Thermal Sciences | Topic: Fluid mechanics (Bernoulli, flow through pipes, turbomachinery), Heat transfer (conduction, convection, radiation), Thermodynamics (laws, Rankine cycle, Brayton cycle, refrigeration), Power plant engineering | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_me_manufacturing", "title": "Manufacturing & Industrial Engineering", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE ME | Subject: Manufacturing and Industrial Engineering | Topic: Metal casting, Forming (forging, rolling, drawing), Joining (welding, soldering), Machining (turning, milling, drilling, grinding), Metrology, Production planning, Operations research, Quality control | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_me_aptitude", "title": "General Aptitude", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Mechanical Engineering | Subject: General Aptitude | Topic: Verbal ability, Numerical ability, Data interpretation, Analytical reasoning | Exam style: GATE-style objective and numerical answer type" }
+          ]
+        },
+        {
+          "id": "gate_ee",
+          "title": "GATE EE",
+          "subtitle": "Electrical Engineering full syllabus",
+          "topics": [
+            { "id": "gate_ee_math", "title": "Engineering Mathematics", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Electrical Engineering | Subject: Engineering Mathematics | Topic: Linear algebra, Calculus, Differential equations, Complex analysis, Probability and statistics, Transform theory | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ee_circuits", "title": "Electric Circuits & Machines", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE EE | Subject: Electric Circuits and Electrical Machines | Topic: Network theorems (Thevenin, Norton, Superposition), AC/DC circuits, Transformers, DC machines, Induction motors, Synchronous machines, Special machines | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ee_signals", "title": "Signals, Systems & Control", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE EE | Subject: Signals and Systems and Control | Topic: LTI systems, Laplace transform, Z-transform, Fourier analysis, State space representation, Transfer functions, Stability analysis, PID controllers, Bode and Nyquist plots | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ee_power", "title": "Power Systems", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE EE | Subject: Power Systems | Topic: Power generation (thermal, hydro, nuclear), Transmission lines, Cable performance, Power flow analysis, Fault analysis, Protection systems, Circuit breakers, Relays, High voltage techniques | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ee_electronics", "title": "Analog & Digital Electronics", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE EE | Subject: Analog and Digital Electronics | Topic: Semiconductor devices, Op-amp circuits, Digital logic gates, Combinational and sequential circuits, ADC/DAC converters, Power electronics (rectifiers, choppers, inverters) | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ee_measurements", "title": "Electrical Measurements", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE EE | Subject: Electrical Measurements and Instrumentation | Topic: Bridges and potentiometers, Measurement of voltage/current/power, CRO, Digital instruments, Transducers, Error analysis | Exam style: GATE-style objective and numerical answer type" }
+          ]
+        },
+        {
+          "id": "gate_ce",
+          "title": "GATE CE",
+          "subtitle": "Civil Engineering full syllabus",
+          "topics": [
+            { "id": "gate_ce_math", "title": "Engineering Mathematics", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE Civil Engineering | Subject: Engineering Mathematics | Topic: Linear algebra, Calculus, Ordinary differential equations, Partial differential equations, Probability and statistics, Numerical methods | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ce_structural", "title": "Structural Engineering", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE CE | Subject: Structural Engineering | Topic: Solid mechanics, Structural analysis (beams, trusses, frames, virtual work), Concrete structures (IS code, beams, slabs, columns, footings), Steel structures (tension, compression, beam-columns, connections) | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ce_geotech", "title": "Geotechnical Engineering", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE CE | Subject: Geotechnical Engineering | Topic: Soil classification, Compaction, Permeability, Seepage, Consolidation, Shear strength, Foundation design, Stability of slopes, Earth-retaining structures | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ce_water", "title": "Water Resources Engineering", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE CE | Subject: Water Resources Engineering | Topic: Fluid mechanics, Hydraulics (open channel, pipe flow), Hydrology (precipitation, runoff, hydrograph), Irrigation (canal design, duty and delta), Dams and spillways | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ce_environment", "title": "Environmental Engineering", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE CE | Subject: Environmental Engineering | Topic: Water quality and treatment, Sewage and wastewater treatment, Solid waste management, Air pollution, Noise pollution, Environmental impact assessment | Exam style: GATE-style objective and numerical answer type" },
+            { "id": "gate_ce_transport", "title": "Transportation Engineering", "categoryPrompt": "Engineering entrance exam preparation | Exam: GATE CE | Subject: Transportation Engineering | Topic: Highway engineering (geometric design, pavement materials, pavement design), Traffic engineering (speed, flow, density), Railway engineering, Airport engineering basics, Surveying | Exam style: GATE-style objective and numerical answer type" }
+          ]
+        },
+        {
+          "id": "ssc_je",
+          "title": "SSC JE / RRB JE",
+          "subtitle": "Junior Engineer technical prep",
+          "topics": [
+            { "id": "ssc_je_civil", "title": "Civil Engineering", "categoryPrompt": "Indian government exam preparation | Exam: SSC JE and RRB JE | Subject: Civil Engineering | Topic: Building materials and construction, Strength of materials, Fluid mechanics, Soil mechanics, RCC and steel design, Surveying, Transportation engineering, Environmental engineering | Exam style: objective MCQ" },
+            { "id": "ssc_je_mechanical", "title": "Mechanical Engineering", "categoryPrompt": "Indian government exam preparation | Exam: SSC JE | Subject: Mechanical Engineering | Topic: Strength of materials, Thermodynamics, Fluid mechanics, Production engineering, Industrial engineering, Machine design basics | Exam style: objective MCQ" },
+            { "id": "ssc_je_electrical", "title": "Electrical Engineering", "categoryPrompt": "Indian government exam preparation | Exam: SSC JE | Subject: Electrical Engineering | Topic: Basic electrical engineering, Electrical machines, Power systems, Control systems, Measurements, Electrical installations and wiring | Exam style: objective MCQ" },
+            { "id": "ssc_je_electronics", "title": "Electronics & Communication", "categoryPrompt": "Indian government exam preparation | Exam: SSC JE | Subject: Electronics and Communication Engineering | Topic: Electronic devices, Analog and digital electronics, Communication systems, Microprocessors, Control systems, Instrumentation | Exam style: objective MCQ" }
+          ]
+        },
+        {
+          "id": "isro_drdo",
+          "title": "ISRO / DRDO Scientist",
+          "subtitle": "Scientist Engineer recruitment prep",
+          "topics": [
+            { "id": "isro_cs", "title": "Computer Science (ISRO/DRDO)", "categoryPrompt": "Indian government research organization exam preparation | Exam: ISRO DRDO Scientist Computer Science | Subject: Computer Science | Topic: Data structures, Algorithms, Operating systems, DBMS, Computer networks, Software engineering, Compiler design, TOC, Digital logic | Exam style: objective MCQ with technical depth" },
+            { "id": "isro_ece", "title": "Electronics (ISRO/DRDO)", "categoryPrompt": "Indian government research organization exam preparation | Exam: ISRO DRDO Scientist Electronics | Subject: Electronics and Communication | Topic: Analog circuits, Digital electronics, Signals and systems, Control systems, Communication systems, Microprocessors, Electromagnetics | Exam style: objective MCQ with technical depth" },
+            { "id": "isro_mechanical", "title": "Mechanical Engineering (ISRO/DRDO)", "categoryPrompt": "Indian government research organization exam preparation | Exam: ISRO DRDO Scientist Mechanical | Subject: Mechanical Engineering | Topic: Engineering mechanics, Thermodynamics, Heat transfer, Fluid mechanics, Manufacturing processes, Aerospace applications | Exam style: objective MCQ with technical depth" },
+            { "id": "isro_space_gk", "title": "Space Science & General Aptitude", "categoryPrompt": "Indian government research organization exam preparation | Exam: ISRO DRDO | Subject: Space Science and General Aptitude | Topic: ISRO missions and achievements, Satellite technology, Launch vehicles, Indian defence technology, DRDO projects, Verbal ability, Quantitative aptitude | Exam style: objective MCQ" }
+          ]
+        }
+      ]
+    }
+  ]
+}

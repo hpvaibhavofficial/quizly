@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home Screen (Bottom Nav) -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.quizz_app.ui.home.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_homeFragment_to_multiplayerMenuFragment"
+            app:destination="@id/multiplayerMenuFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_customQuizFragment"
+            app:destination="@id/customQuizFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_dailyChallengeFragment"
+            app:destination="@id/dailyChallengeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_examFieldsFragment"
+            app:destination="@id/examFieldsFragment" />
+        <!-- Bell: dedicated notifications screen (new instance; pop anything above Home first). -->
+        <action
+            android:id="@+id/action_homeFragment_to_notificationsFragment"
+            app:destination="@id/notificationsFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- Bottom nav Inbox tab -->
+    <fragment
+        android:id="@+id/messagesFragment"
+        android:name="com.example.quizz_app.ui.messages.MessagesFragment"
+        android:label="@string/messages_title" />
+
+    <!-- Bell icon: full notifications list (same UI as Inbox, separate graph entry = fresh fragment) -->
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.example.quizz_app.ui.messages.MessagesFragment"
+        android:label="@string/notifications_title" />
+
+    <!-- Daily Challenge -->
+    <fragment
+        android:id="@+id/dailyChallengeFragment"
+        android:name="com.example.quizz_app.ui.home.DailyChallengeFragment"
+        android:label="Daily Challenge" />
+
+    <fragment
+        android:id="@+id/examFieldsFragment"
+        android:name="com.example.quizz_app.ui.home.ExamFieldsFragment"
+        android:label="Exam Fields">
+        <action
+            android:id="@+id/action_examFieldsFragment_to_examTopicsFragment"
+            app:destination="@id/examTopicsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/examTopicsFragment"
+        android:name="com.example.quizz_app.ui.home.ExamTopicsFragment"
+        android:label="Exam Topics" />
+
+    <!-- Custom Quiz (solo: by topic or PDF) -->
+    <fragment
+        android:id="@+id/customQuizFragment"
+        android:name="com.example.quizz_app.ui.customquiz.CustomQuizFragment"
+        android:label="Custom Quiz" />
+
+    <!-- Leaderboard (Bottom Nav) -->
+    <fragment
+        android:id="@+id/leaderBoardFragment"
+        android:name="com.example.quizz_app.ui.leaderboard.LeaderBoardFragment"
+        android:label="Leaderboard" />
+
+    <!-- Settings (Bottom Nav) -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.quizz_app.ui.settings.SettingsFragment"
+        android:label="Settings">
+        <action
+            android:id="@+id/action_settingsFragment_to_privacyPolicyFragment"
+            app:destination="@id/privacyPolicyFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/privacyPolicyFragment"
+        android:name="com.example.quizz_app.ui.settings.PrivacyPolicyFragment"
+        android:label="Privacy Policy"
+        tools:layout="@layout/fragment_privacy_policy" />
+
+    <!-- Multiplayer Menu/Lobby (stays in MainActivity2) -->
+    <fragment
+        android:id="@+id/multiplayerMenuFragment"
+        android:name="com.example.quizz_app.ui.multiplayer.MultiplayerMenuFragment"
+        android:label="1v1 Battle">
+        <action
+            android:id="@+id/action_multiplayerMenuFragment_to_createRoomOptionsFragment"
+            app:destination="@id/createRoomOptionsFragment" />
+        <action
+            android:id="@+id/action_multiplayerMenuFragment_to_waitingRoomFragment"
+            app:destination="@id/waitingRoomFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createRoomOptionsFragment"
+        android:name="com.example.quizz_app.ui.multiplayer.CreateRoomOptionsFragment"
+        android:label="Create Room">
+        <action
+            android:id="@+id/action_createRoomOptionsFragment_to_waitingRoomFragment"
+            app:destination="@id/waitingRoomFragment"
+            app:popUpTo="@id/multiplayerMenuFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- Waiting Room (stays in MainActivity2) -->
+    <fragment
+        android:id="@+id/waitingRoomFragment"
+        android:name="com.example.quizz_app.ui.multiplayer.WaitingRoomFragment"
+        android:label="Waiting Room" />
+
+</navigation>

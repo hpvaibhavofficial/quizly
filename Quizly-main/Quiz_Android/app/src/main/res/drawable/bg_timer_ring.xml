@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Used as track for circular timer; progress drawn by CircularProgressIndicator -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="ring"
+    android:innerRadiusRatio="2.8"
+    android:thicknessRatio="0.12"
+    android:useLevel="false">
+    <solid android:color="#1A6B2FCC" />
+</shape>

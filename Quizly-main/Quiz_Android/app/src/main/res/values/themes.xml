@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Quizz_app" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+        <item name="colorPrimaryContainer">@color/surfaceVariant</item>
+        <item name="colorOnPrimaryContainer">@color/primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+        <item name="colorSurfaceVariant">@color/surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/onSurfaceDim</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <!-- Allow drawing into cutout; fragment top insets + nav host side/bottom insets keep content safe -->
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">shortEdges</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <!-- 3D pill buttons app-wide (filled / outlined / tonal); keeps palette via drawables -->
+        <item name="materialButtonStyle">@style/Widget.Quizz.Button.Contained3D</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.Quizz.Button.Outlined3D</item>
+        <item name="materialButtonTonalStyle">@style/Widget.Quizz.Button.Tonal3D</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Quizz.HeadlineMedium</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Quizz.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Quizz.BodyMedium</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Quizz.LabelLarge</item>
+    </style>
+
+    <style name="Theme.Quizz_app" parent="Base.Theme.Quizz_app">
+        <!-- Global CardView default -->
+        <item name="cardViewStyle">@style/Widget.Quizz.CardView</item>
+    </style>
+
+    <style name="Widget.Quizz.CardView" parent="CardView">
+        <item name="cardBackgroundColor">@color/cardBackground</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">16dp</item>
+    </style>
+
+    <!-- Material 3 alert dialogs: rounded shape, readable type, primary/secondary actions (Google-style). -->
+    <style name="ShapeAppearance.Quizz.Dialog" parent="ShapeAppearance.Material3.Corner.ExtraLarge" />
+
+    <!-- Must extend Material's dialog title/body styles (they include layout_width/height). Pure TextAppearance here crashes m3_alert_dialog_title. -->
+    <style name="TextAppearance.Quizz.Dialog.Title" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="TextAppearance.Quizz.Dialog.Body" parent="MaterialAlertDialog.Material3.Body.Text">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+    <style name="TextAppearance.Quizz.Dialog.SectionLabel" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/onSurfaceDim</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <style name="Widget.Quizz.Dialog.Button.Positive" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+    <style name="Widget.Quizz.Dialog.Button.Negative" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="ThemeOverlay.Quizz.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/cardBackground</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+        <item name="colorOnSurfaceVariant">@color/onSurfaceDim</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Quizz.Dialog</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/TextAppearance.Quizz.Dialog.Title</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/TextAppearance.Quizz.Dialog.Body</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Quizz.Dialog.Button.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Quizz.Dialog.Button.Negative</item>
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.Quizz_app.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/splashBackground</item>
+        <item name="android:statusBarColor">@color/splashBackground</item>
+        <item name="android:navigationBarColor">@color/splashBackground</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">shortEdges</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <!-- Typography: good readability, not over-styled -->
+    <style name="TextAppearance.Quizz.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="TextAppearance.Quizz.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="TextAppearance.Quizz.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextAppearance.Quizz.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <!-- Default filled: raised pill (layer-list), brand purple from colors -->
+    <style name="Widget.Quizz.Button.Contained3D" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/btn_3d_pill_filled</item>
+        <item name="backgroundTint">@null</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cornerRadius">999dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/onPrimary</item>
+    </style>
+
+    <style name="Widget.Quizz.Button.Outlined3D" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:background">@drawable/btn_3d_pill_outlined</item>
+        <item name="backgroundTint">@null</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cornerRadius">999dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <style name="Widget.Quizz.Button.Tonal3D" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:background">@drawable/btn_3d_pill_tonal</item>
+        <item name="backgroundTint">@null</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cornerRadius">999dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Primary button: same as 3D filled (explicit style in layouts) -->
+    <style name="Widget.Quizz.Button.Primary" parent="Widget.Quizz.Button.Contained3D" />
+
+    <!-- Accent button (teal label on purple 3D pill) -->
+    <style name="Widget.Quizz.Button.Accent" parent="Widget.Quizz.Button.Contained3D">
+        <item name="android:textColor">@color/onAccentTeal</item>
+    </style>
+
+    <!-- Secondary / outline button -->
+    <style name="Widget.Quizz.Button.Secondary" parent="Widget.Quizz.Button.Outlined3D">
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <style name="Widget.Quizz.CategoryCard" parent="CardView">
+        <item name="cardBackgroundColor">@color/cardBackground</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+
+    <style name="Widget.Quizz.GovExamCard" parent="CardView">
+        <item name="cardBackgroundColor">#FFFFFF</item>
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">4dp</item>
+    </style>
+
+    <style name="Widget.Quizz.Card" parent="CardView">
+        <item name="cardBackgroundColor">@color/cardBackground</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardCornerRadius">16dp</item>
+    </style>
+</resources>

@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/resultBackground"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_gold">
+
+    <!-- Confetti overlay (animates from bottom on win, covers full screen) -->
+    <ImageView
+        android:id="@+id/confettiView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        android:visibility="gone"
+        android:contentDescription="@null"
+        android:elevation="2dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Decorative glow blobs -->
+    <View
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:background="@drawable/bg_circle_glow"
+        android:alpha="0.25"
+        android:layout_marginTop="-100dp"
+        android:layout_marginStart="-60dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <View
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:background="@drawable/bg_circle_glow"
+        android:alpha="0.18"
+        android:layout_marginEnd="-80dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/resultBottomSheet"
+        app:layout_constraintVertical_bias="0.6" />
+
+    <!-- Trophy GIF (win) -->
+    <ImageView
+        android:id="@+id/ivTrophy"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="@null"
+        android:visibility="gone"
+        android:elevation="4dp"
+        app:layout_constraintBottom_toTopOf="@id/tvResultTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="8dp" />
+
+    <!-- You Lose GIF (lose) -->
+    <ImageView
+        android:id="@+id/ivYouLose"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="@null"
+        android:visibility="gone"
+        android:elevation="4dp"
+        app:layout_constraintBottom_toTopOf="@id/tvResultTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Result Title -->
+    <TextView
+        android:id="@+id/tvResultTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="38sp"
+        android:fontFamily="sans-serif-black"
+        android:letterSpacing="-0.01"
+        android:textColor="@color/mp_text_white"
+        android:gravity="center"
+        android:elevation="4dp"
+        app:layout_constraintBottom_toTopOf="@id/resultBottomSheet"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Bottom white sheet -->
+    <FrameLayout
+        android:id="@+id/resultBottomSheet"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_result_bottom_sheet"
+        android:elevation="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0"
+        app:layout_constraintHeight_percent="0.66">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:overScrollMode="ifContentScrolls">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="28dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="20dp">
+
+            <!-- VS label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="FINAL SCORE"
+                android:textSize="11sp"
+                android:textColor="@color/onSurfaceDim"
+                android:fontFamily="sans-serif-black"
+                android:letterSpacing="0.12"
+                android:textAllCaps="true"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Player score comparison row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="3"
+                android:gravity="center_vertical">
+
+                <!-- MY side -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_result_my_side"
+                    android:paddingTop="18dp"
+                    android:paddingBottom="18dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp">
+
+                    <!-- Avatar circle -->
+                    <FrameLayout
+                        android:layout_width="52dp"
+                        android:layout_height="52dp"
+                        android:background="@drawable/bg_avatar_purple"
+                        android:layout_marginBottom="10dp">
+                        <TextView
+                            android:id="@+id/tvMyInitial"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="Y"
+                            android:textSize="22sp"
+                            android:fontFamily="sans-serif-black"
+                            android:textColor="@color/white" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvMyName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="YOU"
+                        android:textSize="12sp"
+                        android:fontFamily="sans-serif-medium"
+                        android:textColor="@color/onSurfaceDim"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/tvMyFinalScore"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3"
+                        android:textSize="40sp"
+                        android:fontFamily="sans-serif-black"
+                        android:textColor="@color/primary"
+                        android:layout_gravity="center"
+                        android:gravity="center" />
+
+                </LinearLayout>
+
+                <!-- VS divider -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.8"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="VS"
+                        android:textSize="18sp"
+                        android:fontFamily="sans-serif-black"
+                        android:textColor="@color/outlineVariant"
+                        android:letterSpacing="0.08" />
+
+                </LinearLayout>
+
+                <!-- OPPONENT side -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/bg_result_opponent_side"
+                    android:paddingTop="18dp"
+                    android:paddingBottom="18dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp">
+
+                    <!-- Avatar circle -->
+                    <FrameLayout
+                        android:layout_width="52dp"
+                        android:layout_height="52dp"
+                        android:background="@drawable/bg_avatar_gray"
+                        android:layout_marginBottom="10dp">
+                        <TextView
+                            android:id="@+id/tvOpponentInitial"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:text="O"
+                            android:textSize="22sp"
+                            android:fontFamily="sans-serif-black"
+                            android:textColor="@color/white" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvOpponentName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="OPPONENT"
+                        android:textSize="12sp"
+                        android:fontFamily="sans-serif-medium"
+                        android:textColor="@color/onSurfaceDim"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/tvOpponentFinalScore"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1"
+                        android:textSize="40sp"
+                        android:fontFamily="sans-serif-black"
+                        android:textColor="@color/onSurfaceFaded"
+                        android:layout_gravity="center"
+                        android:gravity="center" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- XP + Accuracy stats row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_result_xp_summary_pill"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <!-- XP earned -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="12dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_flame"
+                        app:tint="@color/result_xp_flame_tint" />
+
+                    <TextView
+                        android:id="@+id/tvMpXp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:text="+— XP"
+                        android:textColor="@color/result_xp_flame_tint"
+                        android:textSize="15sp"
+                        android:fontFamily="sans-serif-black" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="@color/outlineVariant" />
+
+                <!-- Accuracy -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="12dp">
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_stat_analytics"
+                        app:tint="@color/result_stats_icon_tint" />
+
+                    <TextView
+                        android:id="@+id/tvMpAccuracy"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:text="—%"
+                        android:textColor="@color/result_stats_icon_tint"
+                        android:textSize="15sp"
+                        android:fontFamily="sans-serif-black" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/outlineVariant"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="14dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/mp_result_solutions_title"
+                android:textAppearance="@style/TextAppearance.Quizz.LabelLarge"
+                android:textColor="@color/onSurfaceDim"
+                android:layout_marginBottom="8dp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvMultiplayerSolutions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:overScrollMode="never"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvMultiplayerSolutionsEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:text="@string/mp_result_solutions_empty"
+                android:textAppearance="@style/TextAppearance.Quizz.BodyMedium"
+                android:textColor="@color/onSurfaceDim"
+                android:visibility="gone" />
+
+            <!-- Battle Again button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPlayAgain"
+                style="@style/Widget.Material3.Button"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="Battle Again"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-black"
+                android:layout_marginBottom="12dp"
+                app:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                app:cornerRadius="18dp"
+                app:elevation="4dp" />
+
+            <!-- Back to Lobby button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnExit"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Back to Lobby"
+                android:textColor="@color/onSurfaceDim"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif-medium"
+                app:strokeColor="@color/outlineVariant"
+                app:cornerRadius="14dp" />
+
+        </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Soft purple-to-white gradient: ties to theme without overwhelming -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="160"
+                android:startColor="#F5F0FC"
+                android:centerColor="#F8F5FC"
+                android:endColor="#FFFBFE"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Very subtle teal tint at bottom (hybrid accent hint) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#00000000"
+                android:endColor="#1200796B"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="165"
+                android:startColor="#F3E8FF"
+                android:centerColor="#FDF8FF"
+                android:endColor="#E8F4FF"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Soft top accent (Material / Google-style hero band) -->
+    <item android:gravity="top">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#336B2FCC"
+                android:endColor="#006B2FCC"
+                android:type="linear" />
+            <size android:height="220dp" />
+        </shape>
+    </item>
+</layer-list>

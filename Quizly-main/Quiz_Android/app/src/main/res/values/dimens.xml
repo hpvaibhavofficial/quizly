@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Small extra on top of system inset; keep 0 to avoid a large gap (Blinkit-style uses inset only) -->
+    <dimen name="safe_area_extra_top">0dp</dimen>
+
+    <!-- Fragment content: works on any device, safe from status bar and bottom nav -->
+    <dimen name="fragment_padding_top">24dp</dimen>
+    <dimen name="fragment_padding_bottom">24dp</dimen>
+    <!-- Offset for promo “stacked” shadow behind cards (matches home 8dp inset) -->
+    <dimen name="card_stack_shadow_offset">8dp</dimen>
+    <!-- Home govt exam grid: keep subtitle line box equal so rows look even -->
+    <dimen name="gov_exam_grid_subtitle_min_height">30dp</dimen>
+    <dimen name="fragment_padding_horizontal">24dp</dimen>
+    <dimen name="fragment_padding_vertical">24dp</dimen>
+
+    <!-- Section spacing -->
+    <dimen name="section_spacing">20dp</dimen>
+    <dimen name="card_spacing">12dp</dimen>
+    <dimen name="header_subtitle_spacing">4dp</dimen>
+</resources>

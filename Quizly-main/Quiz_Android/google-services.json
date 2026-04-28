@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "159500097589",
+    "project_id": "quizapp-92a42",
+    "storage_bucket": "quizapp-92a42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:159500097589:android:4bf908680079a70449397c",
+        "android_client_info": {
+          "package_name": "com.ayushman.quizly"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "159500097589-4at624nj2f5ueohervuge2se2nci9ma6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ayushman.quizly",
+            "certificate_hash": "bbde858992b7dd3f5aae6546feaa6627ab212b32"
+          }
+        },
+        {
+          "client_id": "159500097589-00tmalrlevh1sqfmsnf3h5drcj23hkbu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxXQdRXvtxwZ7bPMsV2h4xQaCHMsi0YZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "159500097589-00tmalrlevh1sqfmsnf3h5drcj23hkbu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

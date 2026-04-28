@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/loading_quiz_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="28dp"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="16dp"
+        app:cardBackgroundColor="@android:color/transparent">
+
+        <!-- Background applied in LoadingQuizDialogFragment (activity context = correct night drawables). -->
+        <FrameLayout
+            android:id="@+id/loading_dialog_surface"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:minHeight="200dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:paddingHorizontal="24dp"
+                android:paddingTop="28dp"
+                android:paddingBottom="28dp">
+
+                <!-- Ambient rings (Material-style depth) -->
+                <FrameLayout
+                    android:layout_width="132dp"
+                    android:layout_height="132dp">
+
+                    <View
+                        android:id="@+id/loadingQuizGlowRing"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center"
+                        android:background="@android:color/transparent"
+                        android:alpha="0.45" />
+
+                    <com.airbnb.lottie.LottieAnimationView
+                        android:id="@+id/loadingQuizLottie"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="@null"
+                        android:importantForAccessibility="no"
+                        app:lottie_autoPlay="true"
+                        app:lottie_loop="true"
+                        app:lottie_rawRes="@raw/loading" />
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/loadingQuizEyebrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:textAppearance="@style/TextAppearance.Quizz.LabelLarge"
+                    android:textColor="?attr/colorPrimary"
+                    android:letterSpacing="0.12"
+                    android:textAllCaps="true"
+                    android:text="@string/loading_dialog_eyebrow" />
+
+                <TextView
+                    android:id="@+id/loadingQuizMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:textAppearance="@style/TextAppearance.Quizz.HeadlineMedium"
+                    android:textColor="?attr/colorOnSurface"
+                    android:text="@string/loading_dialog_static_title"
+                    android:letterSpacing="-0.02" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/loadingQuizTopicChip"
+                    style="@style/Widget.Material3.Chip.Assist"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textColor="?attr/colorOnSecondaryContainer"
+                    app:chipBackgroundColor="?attr/colorSecondaryContainer"
+                    app:chipMinHeight="32dp"
+                    app:chipIconVisible="false"
+                    android:visibility="gone"
+                    tools:text="Science"
+                    tools:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/loadingQuizSubtitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:textAppearance="@style/TextAppearance.Quizz.BodyMedium"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:lineSpacingMultiplier="1.15"
+                    android:text="@string/loading_dialog_static_subtitle" />
+
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!--
+        House body with chimney on the right side of the roof.
+        Chimney: M20,9.5 → up to y=4 → across to x=17 → down to y=7.09 (where roof meets chimney)
+        Roof peak at (12, 2.5), eaves at x=2 and x=22.
+        Walls at x=4 (left) and x=20 (right), floor at y=22.
+        Door opening: x=10–14, y=16–22.
+    -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20,9.5L20,4L17,4L17,7.09L12,2.5L2,9.5L2,11L4,11L4,22L10,22L10,16L14,16L14,22L20,22L20,11L22,11Z" />
+
+</vector>

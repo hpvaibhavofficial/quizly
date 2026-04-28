@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raised pill: darker band below + face + subtle top rim (colors from palette). -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#40FFFFFF">
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/buttonPrimaryVariant" />
+                    <corners android:radius="999dp" />
+                </shape>
+            </item>
+            <item android:bottom="5dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/buttonPrimary" />
+                    <corners android:radius="999dp" />
+                    <stroke
+                        android:width="1dp"
+                        android:color="@color/button_3d_rim" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

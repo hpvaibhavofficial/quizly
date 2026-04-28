@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active: brand purple (light) / white (dark) -->
+    <item android:color="@color/bottomNavIconActive" android:state_checked="true" />
+    <!-- Inactive: muted purple-gray (light) / soft lavender (dark) -->
+    <item android:color="@color/bottomNavIconInactive" />
+</selector>

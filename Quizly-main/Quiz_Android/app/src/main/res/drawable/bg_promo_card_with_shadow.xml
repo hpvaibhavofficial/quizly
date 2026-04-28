@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow layer -->
+    <item
+        android:left="2dp"
+        android:top="4dp"
+        android:right="2dp"
+        android:bottom="2dp">
+        <shape>
+            <solid android:color="#33000000" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+
+    <!-- Main card background -->
+    <item
+        android:bottom="4dp">
+        <shape>
+            <solid android:color="@android:color/white" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+</layer-list>

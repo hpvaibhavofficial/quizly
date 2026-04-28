@@ -1,0 +1,8 @@
+# Optional overrides when using profile "local".
+#
+# Default in application.properties already loads:
+#   ${user.dir}/firebase-service-account.json
+# i.e. quizz_appp/firebase-service-account.json next to pom.xml when you run from that module.
+#
+# Alternative: put the JSON under src/main/resources/ and use:
+# firebase.service-account-path=classpath:firebase-service-account.json

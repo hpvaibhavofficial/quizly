@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Active-item pill: theme-aware (subtle purple in light, soft glow in dark) -->
+    <style name="Widget.Quizz.BottomNavigation.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/bottomNavActiveIndicator</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Quizz.BottomNav.Indicator</item>
+    </style>
+
+    <!-- Fully rounded pill shape for the indicator -->
+    <style name="ShapeAppearance.Quizz.BottomNav.Indicator" parent="ShapeAppearance.Material3.Corner.Full" />
+
+    <style name="Widget.Quizz.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="itemIconTint">@drawable/nav_item_color</item>
+        <item name="itemTextColor">@drawable/nav_item_color</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="itemHorizontalTranslationEnabled">false</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Quizz.BottomNavigation.ActiveIndicator</item>
+        <item name="itemIconSize">26dp</item>
+        <item name="itemPaddingTop">10dp</item>
+        <item name="itemPaddingBottom">10dp</item>
+        <item name="android:minHeight">64dp</item>
+    </style>
+
+</resources>

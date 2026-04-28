@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Splash Screen (dark in night mode) -->
+    <color name="splashBackground">#121212</color>
+
+    <!-- === DARK THEME – Black everywhere, cards elevated === -->
+    <!-- Background/Surface = Black (#121212), Cards = Elevated (#2D2D2D) -->
+    <color name="background">#121212</color>
+    <color name="surface">#121212</color>
+    <color name="surfaceVariant">#121212</color>
+    <color name="surfaceElevated">#2D2D2D</color>
+    <color name="onSurface">#E6E1E5</color>
+    <color name="onSurfaceDim">#CAC4D0</color>
+    <color name="onSurfaceFaded">#938F99</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primary">#BB86FC</color>
+    <color name="primaryDark">#9D6BD9</color>
+    <color name="primaryLight">#D4B4FF</color>
+    <color name="accent">#03DAC6</color>
+    <color name="outline">#3D3D3D</color>
+    <color name="outlineVariant">#3D3D3D</color>
+
+    <!-- Bottom navigation -->
+    <color name="bottomNavActiveChip">#339D6BD9</color>
+    <color name="bottomNavBgTop">#1E1248</color>
+    <color name="bottomNavBgBottom">#0D0820</color>
+    <color name="bottomNavBorderTop">#556B2FCC</color>
+    <color name="bottomNavIconActive">#FFFFFF</color>
+    <color name="bottomNavIconInactive">#7B6FA8</color>
+    <color name="bottomNavActiveIndicator">#4DBB86FC</color>
+
+    <!-- Cards - Lighter than background with subtle border -->
+    <color name="buttonPrimary">#BB86FC</color>
+    <color name="buttonPrimaryVariant">#9D6BD9</color>
+    <color name="button_3d_rim">#33FFFFFF</color>
+    <!-- Was near-black: invisible on dark bg; light “shadow” band for 3D outline/tonal pills -->
+    <color name="button_3d_outline_depth">#4DFFFFFF</color>
+    <color name="button_3d_tonal_shadow">#40FFFFFF</color>
+    <color name="button_3d_tonal_face">#2D2D2D</color>
+    <color name="cardBackground">#2D2D2D</color>
+    <color name="dialogHeroGradientStart">#3D2D4A</color>
+    <color name="dialogHeroGradientEnd">#2A2838</color>
+    <color name="cardStroke">#3D3D3D</color>
+    <color name="cardShadow">#40000000</color>
+
+    <!-- Golden accent (profile card - brighter for dark mode) -->
+    <color name="goldenText">#FFB74D</color>
+    <color name="goldenAccent">#FF9800</color>
+
+    <!-- Home header (black background) -->
+    <color name="homeHeaderDark">#121212</color>
+    <color name="onHomeHeader">#FFFFFF</color>
+    <color name="homeHeaderTagline">#CAC4D0</color>
+    <color name="onboarding_progress_fill">#66BB6A</color>
+    <color name="onboarding_progress_track">#3D3D3D</color>
+
+    <color name="homeYellow">#FFEB3B</color>
+    <color name="homeYellowSoft">#FFF59D</color>
+    <color name="promoPink">#FF4081</color>
+    <color name="onPromoPink">#FFFFFF</color>
+    
+    <!-- Explore cards (darker tinted versions) -->
+    <color name="exploreCardPurple">#2D2535</color>
+    <color name="exploreCardTeal">#1E2D2A</color>
+    <color name="exploreCardGreen">#252D1E</color>
+
+    <!-- Secondary (readable on dark) -->
+    <color name="success">#00E676</color>
+    <color name="warning">#FFB300</color>
+    <color name="error">#CF6679</color>
+    <color name="info">#03DAC6</color>
+    <color name="correct">#00E676</color>
+    <color name="incorrect">#CF6679</color>
+    <color name="correctOption">#00E676</color>
+    <color name="wrongOption">#CF6679</color>
+    <color name="victory">#FFD54F</color>
+    <color name="defeat">#78909C</color>
+    <color name="draw">#BB86FC</color>
+
+    <!-- Accent Teal (brighter for dark mode) -->
+    <color name="accentTeal">#4DB6AC</color>
+    <color name="accentTealDark">#00897B</color>
+    <color name="accentTealLight">#80CBC4</color>
+    <color name="onAccentTeal">#000000</color>
+
+    <!-- Leaderboard (black background) -->
+    <color name="leaderboard_header_bg">#121212</color>
+    <color name="leaderboard_list_bg">#121212</color>
+
+    <!-- Overlay -->
+    <color name="overlay">#80000000</color>
+    <color name="overlayLight">#40000000</color>
+    <color name="glassMorphism">#1AFFFFFF</color>
+
+    <!-- Gradients (subtle on dark) -->
+    <color name="gradientPurpleStart">#9D6BD9</color>
+    <color name="gradientPurpleEnd">#BB86FC</color>
+    <color name="gradientBlueStart">#03DAC6</color>
+    <color name="gradientBlueEnd">#018786</color>
+    <color name="gradientGoldStart">#FFD54F</color>
+    <color name="gradientGoldEnd">#FFB300</color>
+    <color name="gradientOrangeStart">#FF8A65</color>
+    <color name="gradientOrangeEnd">#FF5252</color>
+
+    <!-- Multiplayer – black background, cards elevated -->
+    <color name="mp_primary_purple">#BB86FC</color>
+    <color name="mp_primary_indigo">#9D6BD9</color>
+    <color name="mp_accent_pink">#CF6679</color>
+    <color name="mp_bg_light">#121212</color>
+    <color name="mp_bg_card">#2D2D2D</color>
+    <color name="mp_overlay">#80000000</color>
+    <color name="mp_text_primary">#E6E1E5</color>
+    <color name="mp_text_secondary">#CAC4D0</color>
+    <color name="mp_text_white">#FFFFFF</color>
+    <color name="mp_victory_gold">#FFD54F</color>
+    <color name="mp_defeat_gray">#78909C</color>
+    <color name="mp_draw_purple">#BB86FC</color>
+    <color name="mp_score_green">#00E676</color>
+    <color name="mp_score_red">#CF6679</color>
+    <color name="mp_correct">#00E676</color>
+    <color name="mp_wrong">#CF6679</color>
+    <color name="mp_gradient_purple_start">#9D6BD9</color>
+    <color name="mp_gradient_purple_end">#BB86FC</color>
+    <color name="mp_gradient_orange_start">#FF8A65</color>
+    <color name="mp_gradient_orange_end">#FF5252</color>
+    <color name="mp_gradient_gold_start">#FFD54F</color>
+    <color name="mp_gradient_gold_end">#FFB300</color>
+    <color name="mp_result_scores_card">#E62D2D2D</color>
+    <color name="mp_result_scores_stroke">#33FFFFFF</color>
+
+    <!-- Leaderboard Gen Z (dark — matches elevated cards + neon accents) -->
+    <color name="lb_hero_dark">#05040A</color>
+    <color name="lb_hero_mid">#140A28</color>
+    <color name="lb_hero_glow">#3D2468</color>
+    <color name="lb_sheet">#14121C</color>
+    <color name="lb_sheet_edge">#2A2538</color>
+    <color name="lb_glass">#14FFFFFF</color>
+    <color name="lb_neon_mint">#00E5C8</color>
+    <color name="lb_neon_pink">#FF8AB5</color>
+    <color name="lb_neon_lavender">#D4C4FF</color>
+    <color name="lb_podium_dark">#1A1528</color>
+    <color name="lb_text_on_hero">#FFFFFF</color>
+    <color name="lb_text_muted_hero">#9E94B8</color>
+    <color name="lb_row_stroke">#3D3558</color>
+    <color name="lb_your_rank_bg">#2D2D2D</color>
+    <color name="lb_rank_badge_bg">#3D2F55</color>
+    <color name="lb_xp_chip_fill">#33FFFFFF</color>
+
+    <!-- Result flow: same paper layout, dark surfaces -->
+    <color name="result_canvas_bg">#121212</color>
+    <color name="result_canvas_bg_end">#161616</color>
+    <color name="result_card_surface">#2D2D2D</color>
+    <color name="result_card_stroke">#3D3D3D</color>
+    <color name="result_text_primary">#E6E1E5</color>
+    <color name="result_text_secondary">#CAC4D0</color>
+    <color name="result_text_muted">#938F99</color>
+    <color name="result_accent">#BB86FC</color>
+    <color name="result_xp_flame_tint">#FB923C</color>
+    <color name="result_stats_icon_tint">#2DD4BF</color>
+    <color name="result_stat_correct_bg">#1A2E26</color>
+    <color name="result_stat_wrong_bg">#2E1F24</color>
+    <color name="result_stat_neutral_bg">#252525</color>
+    <color name="result_stat_correct_stroke">#166534</color>
+    <color name="result_stat_wrong_stroke">#991B1B</color>
+    <color name="result_stat_neutral_stroke">#3D3D3D</color>
+    <color name="result_chip_fill">#332A1F3D</color>
+    <color name="result_cta_button">#BB86FC</color>
+    <color name="result_cta_button_text">#FFFFFF</color>
+</resources>

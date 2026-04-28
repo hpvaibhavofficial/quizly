@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slightly warmer tint for PDF / custom quiz (night mode) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="135"
+        android:startColor="#2A201A"
+        android:centerColor="#191310"
+        android:endColor="#121212"
+        android:type="linear" />
+    <corners android:radius="28dp" />
+</shape>

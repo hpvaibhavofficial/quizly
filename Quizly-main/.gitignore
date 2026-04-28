@@ -1,0 +1,5 @@
+# Firebase Admin private key
+Quiz_backend/firebase-service-account.json
+
+# Android Firebase config
+Quiz_Android/app/google-services.json

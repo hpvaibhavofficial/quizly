@@ -1,0 +1,268 @@
+<resources>
+    <string name="app_name">Quizz_app</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="welcome_back_format">Welcome back, %1$s</string>
+    <string name="hello_username">Hello, %1$s</string>
+    <string name="points_format">%1$d pts</string>
+    <!-- Web client ID from Firebase/Google Cloud Console (replace with your value) -->
+    <string name="default_web_client_id" translatable="false">159500097589-00tmalrlevh1sqfmsnf3h5drcj23hkbu.apps.googleusercontent.com</string>
+    <string name="sign_in_with_google">Continue with Google</string>
+    <string name="welcome_auth_title">Quizly</string>
+    <string name="welcome_auth_eyebrow">Quiz smarter, not harder</string>
+    <string name="welcome_auth_subtitle">Save your streak, stack XP, and climb the leaderboard.</string>
+    <string name="welcome_sign_up_email">Sign up with email</string>
+    <string name="welcome_have_account">Have an account?</string>
+    <string name="welcome_log_in">Log in</string>
+    <string name="profile_setup_title">What should we call you?</string>
+    <string name="profile_setup_subtitle">This name appears on the leaderboard. You can change it later in Settings.</string>
+    <string name="profile_setup_name_hint">Display name</string>
+    <string name="profile_setup_continue">Continue</string>
+    <string name="onboarding_step_1_of_2">1/2</string>
+    <string name="onboarding_step_2_of_2">2/2</string>
+    <string name="language_onboarding_back">Back</string>
+    <string name="language_onboarding_title">Select app language</string>
+    <string name="language_onboarding_subtitle">You can change language later as well</string>
+    <string name="language_option_en_title">English</string>
+    <string name="language_option_en_desc">Your app language will be English</string>
+    <string name="language_option_hi_title">हिंदी</string>
+    <string name="language_option_hi_desc">आपकी ऐप की भाषा हिंदी होगी</string>
+    <string name="language_onboarding_save_failed">Could not save your choice. Check your connection and try again.</string>
+    <string name="auth_me_fetch_failed">Could not load your profile. Check your connection and try signing in again.</string>
+    <string name="auth_me_fetch_fallback_profile">Couldn’t load your profile from the server yet. Set your name here — we’ll keep trying when you continue.</string>
+    <string name="profile_setup_name_error_empty">Enter a display name</string>
+    <string name="profile_setup_name_error_long">Name must be at most 50 characters</string>
+    <string name="google_sign_in_no_id_token">Google did not return a sign-in token. In Firebase Console, add this app’s SHA-1 (debug and Play signing) under Project settings → Your apps, and use the Web client ID for serverClientId.</string>
+    <string name="google_sign_in_invalid_token">Could not read Google sign-in. Try again or update the app.</string>
+    <string name="or_divider">OR</string>
+    <string name="loading_quiz_message">Generating your quiz…</string>
+    <string name="loading_quiz_subtitle">This\'ll just be a moment</string>
+    <string name="loading_fragment_brand">Quizly</string>
+    <string name="loading_fragment_tagline">Preparing a sharp session for you</string>
+    <string name="loading_dialog_eyebrow">Please wait</string>
+    <string name="loading_dialog_eyebrow_custom">From your file</string>
+    <string name="loading_dialog_static_title">Crafting your quiz</string>
+    <string name="loading_dialog_static_subtitle">We\'re mixing questions with AI—clean layout, fair difficulty, zero clutter.</string>
+    <string name="loading_dialog_custom_title">Building from your PDF</string>
+    <string name="loading_dialog_custom_subtitle">Extracting text and shaping it into focused practice questions.</string>
+    <string name="loading_dialog_topic_chip">Topic · %1$s</string>
+    <string name="loading_error_retry">Try again</string>
+    <string name="loading_error_generic">We couldn\'t load your quiz. Check your connection and try again.</string>
+    <string name="loading_error_no_questions">No questions are available for this topic right now.</string>
+    <string name="loading_error_auth">Server rejected sign-in for quiz loading (401/403). Try signing in again.</string>
+    <string name="loading_error_server">Quiz service is reachable but failed on the server. Please try again.</string>
+    <string name="loading_error_server_detail">Server: %1$s</string>
+    <string name="loading_error_http">Couldn’t load quiz (error %1$d).</string>
+    <string name="loading_error_connection">Couldn’t reach quiz server. Check network/VPN/firewall.</string>
+    <string name="loading_error_host">Can’t find quiz server host. API URL may be wrong or server offline.</string>
+    <string name="loading_error_ssl">Secure connection failed while loading quiz.</string>
+    <string name="loading_error_bad_response">Quiz data format changed. Update app or check backend response.</string>
+    <string name="result_xp_summary">Total XP %1$s · Level %2$d · Account points %3$s</string>
+    <string name="result_sync_failed">Couldn’t sync XP with the server (check connection or try again later). Accuracy above is from this run; account XP may not update until sync works.</string>
+    <string name="result_sign_in_for_xp">Sign in to earn and save normalized XP.</string>
+    <string name="result_offline_xp">Open the quiz from the app while online to save XP.</string>
+    <string name="home_streak_placeholder">—</string>
+    <string name="home_streak_days_format">%1$d day streak</string>
+    <string name="result_dash">—</string>
+    <string name="result_syncing">Syncing your progress…</string>
+    <string name="result_badge_pending">…</string>
+    <string name="result_xp_earned_format">+%1$d XP</string>
+    <string name="result_accuracy_percent_format">%1$.1f%%</string>
+    <string name="result_questions_in_quiz">Questions in quiz: %1$d</string>
+    <string name="result_quiz_completed_title">Quiz completed!</string>
+    <string name="result_analysis_eyebrow">Nice work!</string>
+    <string name="result_label_xp_this_quiz">XP this quiz</string>
+    <string name="result_label_marks_this_quiz">Marks (weighted)</string>
+    <string name="result_label_accuracy">Accuracy</string>
+    <string name="result_breakdown_title">Score breakdown</string>
+    <string name="result_stat_correct">Correct</string>
+    <string name="result_stat_wrong">Wrong</string>
+    <string name="result_stat_unanswered">Unanswered</string>
+    <string name="result_mode_exam">Exam mode</string>
+    <string name="result_mode_practice">Practice</string>
+    <string name="result_continue">Continue</string>
+    <string name="result_tab_analysis">Analysis</string>
+    <string name="result_tab_solutions">Solutions</string>
+    <string name="result_tab_leaderboard">Leaderboard</string>
+    <string name="result_quick_summary">Quick summary</string>
+    <string name="result_topic_rank_format">Rank · %1$d / %2$d</string>
+    <string name="result_topic_score_context">Average in topic · %1$.2f · Best · %2$d</string>
+    <string name="result_topic_beat_format">Players below you · %1$.1f%%</string>
+    <string name="result_solutions_empty">No question data for this run.</string>
+    <string name="result_leaderboard_empty">No topic rankings yet.</string>
+    <string name="result_leaderboard_subtitle">Same category &amp; quiz length — ranked by best score.</string>
+    <string name="result_leaderboard_sign_in_prompt">Sign in to sync your attempt and load this topic leaderboard.</string>
+    <string name="result_leaderboard_you">You</string>
+    <string name="result_option_label">Option %1$s</string>
+    <string name="result_unattempted">Unattempted</string>
+    <string name="result_question_number">Question %1$d</string>
+    <string name="result_correct_label">Correct answer · %1$s</string>
+    <string name="quiz_submit_answer">Submit answer</string>
+    <string name="quiz_select_all_apply">Select all that apply, then tap Submit.</string>
+    <string name="mp_vs_label">VS</string>
+    <string name="mp_waiting_opponent">Waiting for opponent…</string>
+    <string name="result_your_answer_prefix">Your answer: %1$s</string>
+    <string name="result_your_answer_empty">Your answer: none selected</string>
+    <string name="home_level_unknown">Lvl —</string>
+    <string name="home_xp_unknown">—/— XP</string>
+    <string name="home_xp_to_next_unknown">—</string>
+    <string name="leaderboard_row_accuracy">Accuracy · %1$s%%</string>
+    <string name="leaderboard_title_format">Top %1$d (by XP)</string>
+    <string name="leaderboard_podium_line">%1$d XP · %2$s%% acc</string>
+    <string name="leaderboard_your_rank_summary">#%1$d · %2$d XP · %3$s%% accuracy</string>
+    <string name="leaderboard_screen_title">Leaderboard</string>
+    <string name="leaderboard_screen_subtitle">Ranked by XP · show the grind</string>
+    <string name="leaderboard_section_label">The board</string>
+    <string name="leaderboard_your_rank_label">Your spot</string>
+    <string name="leaderboard_keep_going">keep climbing ↑</string>
+    <string name="leaderboard_podium_gold_cd">First place trophy</string>
+    <string name="leaderboard_podium_silver_cd">Second place trophy</string>
+    <string name="leaderboard_podium_bronze_cd">Third place trophy</string>
+    <string name="leaderboard_podium_placeholder">—</string>
+    <string name="cd_notifications">Notifications</string>
+
+    <!-- Dialogs (Material / Google-style) -->
+    <string name="dialog_action_cancel">Cancel</string>
+    <string name="dialog_action_start">Start</string>
+    <string name="dialog_action_save">Save</string>
+    <string name="dialog_action_log_out">Log out</string>
+    <string name="dialog_action_delete">Delete</string>
+    <string name="dialog_action_yes">Yes</string>
+    <string name="dialog_action_no">No</string>
+    <string name="dialog_action_confirm">Confirm</string>
+    <string name="dialog_title_start_quiz">Start quiz</string>
+    <string name="dialog_title_custom_quiz">Custom quiz</string>
+    <string name="dialog_title_static_exam">Exam quiz</string>
+    <string name="dialog_subtitle_custom_quiz">Pick a topic, then tune timer and difficulty.</string>
+    <string name="dialog_subtitle_solo_quiz">Choose timer, length, and difficulty for this run.</string>
+    <string name="dialog_subtitle_static_exam">Configure time, questions, and difficulty. Exam mode enables strict rules.</string>
+    <string name="dialog_section_timer">Timer per question</string>
+    <string name="dialog_section_questions">Number of questions</string>
+    <string name="dialog_section_difficulty">Difficulty</string>
+    <string name="dialog_section_topic">Topic</string>
+    <string name="dialog_section_time_per_question">Time per question</string>
+    <string name="dialog_section_total_time_optional">Total time (optional)</string>
+    <string name="dialog_switch_exam_mode">Exam mode (strict)</string>
+    <string name="dialog_switch_negative_marking">Negative marking</string>
+    <string name="dialog_negative_marking_note">Varies by exam; not applied yet</string>
+    <string name="dialog_title_edit_display_name">Display name</string>
+    <string name="dialog_hint_display_name">Your name</string>
+    <string name="dialog_title_log_out">Sign out?</string>
+    <string name="dialog_message_log_out">You will need to sign in again to sync progress and XP.</string>
+    <string name="dialog_title_delete_account">Delete account?</string>
+    <string name="dialog_message_delete_account">This permanently removes your profile and data. This cannot be undone.</string>
+    <string name="dialog_title_confirm_deletion">Confirm deletion</string>
+    <string name="dialog_message_confirm_deletion">Type DELETE to confirm.</string>
+    <string name="dialog_hint_type_delete">Type DELETE</string>
+    <string name="mp_result_solutions_title">Your answers</string>
+    <string name="mp_result_solutions_empty">No answer breakdown for this match.</string>
+
+    <string name="dialog_title_exit_multiplayer">Leave match?</string>
+    <string name="dialog_message_exit_multiplayer">If you leave, the other player wins. Continue?</string>
+    <string name="multiplayer_error_sign_in_required">Sign in is required for multiplayer.</string>
+    <string name="multiplayer_error_create_room">Failed to create room</string>
+    <string name="multiplayer_error_join_room">Failed to join room</string>
+    <string name="multiplayer_error_auth_401">Could not verify your account with the server. Sign out and sign in again. If this continues, the server must use Firebase credentials for the same project as this app (e.g. FIREBASE_CREDENTIALS_JSON on Railway).</string>
+    <string name="dialog_title_exit_solo">Quit Quiz?</string>
+    <string name="dialog_message_exit_solo">Your progress will be lost if you quit now.</string>
+    <string name="dialog_opponent_wins_warning">⚠ Your opponent will win if you leave!</string>
+    <string name="dialog_action_keep_playing">Keep Playing</string>
+    <string name="dialog_action_quit">Quit</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_messages">Inbox</string>
+    <string name="nav_leaderboard">Leaderboard</string>
+    <string name="nav_settings">Settings</string>
+    <string name="default_notification_channel_id" translatable="false">quizly_general</string>
+    <string name="notification_channel_name">General</string>
+    <string name="messages_title">Inbox</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="messages_subtitle_unread">%1$d unread</string>
+    <string name="messages_empty">No messages yet. We’ll notify you about challenges and updates here.</string>
+    <string name="messages_firebase_hint">Firebase Engage: use Cloud Messaging for push and In-App Messaging for banners while people use the app. This inbox lists messages stored by Quizly on our servers.</string>
+    <string name="messages_error">Couldn’t load messages. Pull to retry.</string>
+    <string name="messages_mark_read">Mark read</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Preferences and account</string>
+    <string name="settings_section_language">Language</string>
+    <string name="cd_quizly_logo">Quizly</string>
+    <string name="cd_edit_profile">Edit profile</string>
+    <string name="settings_badge_tap_edit">✏️ Tap to edit name</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_dark_mode">Dark mode</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_section_app_info">App info</string>
+    <string name="settings_app_version">App version</string>
+    <string name="settings_rate_app">Rate the app</string>
+    <string name="settings_share_app">Share the app</string>
+    <string name="settings_section_legal">Legal</string>
+    <string name="settings_privacy_policy">Privacy policy</string>
+    <string name="settings_terms_of_service">Terms of service</string>
+    <string name="settings_contact_support">Contact support</string>
+    <string name="settings_log_out">Log out</string>
+    <string name="settings_delete_account">Delete account</string>
+    <string name="profile_guest">Guest</string>
+    <string name="profile_quizzer">Quizzer</string>
+    <string name="profile_placeholder_email">email@example.com</string>
+    <string name="toast_name_updated">Name updated!</string>
+    <string name="toast_name_sync_server_failed">We couldn’t save your name to our servers. Check your internet and tap Continue again.</string>
+    <string name="profile_save_error_auth">Server rejected sign-in (401). Backend must use the same Firebase project as this app and have Admin credentials configured.</string>
+    <string name="profile_save_error_server">Our servers couldn’t save your name right now. Please try again in a moment.</string>
+    <string name="profile_save_error_server_detail">Server: %1$s</string>
+    <string name="profile_save_error_not_found">Couldn’t reach your profile on the server. The app URL may be wrong or the API may have moved.</string>
+    <string name="profile_save_error_http">Couldn’t save your name (error %1$d). Try again or contact support.</string>
+    <string name="profile_save_error_connection">Couldn’t reach the server. Check Wi‑Fi / mobile data, VPN, or firewall.</string>
+    <string name="profile_save_error_host">Can’t find the game server. It may be offline, or this build may be pointing at the wrong API URL.</string>
+    <string name="profile_save_error_ssl">Secure connection failed. Check date &amp; time on this device and try again.</string>
+    <string name="profile_save_error_bad_response">Server reply didn’t match what the app expected. Update the app or check backend version.</string>
+    <string name="profile_save_error_generic">Couldn’t save your name. Please try again.</string>
+    <string name="toast_failed_generic">Failed: %1$s</string>
+    <string name="toast_type_delete_confirm">Please type DELETE to confirm</string>
+    <string name="toast_no_user_logged_in">No user logged in</string>
+    <string name="toast_account_deleted">Account deleted</string>
+    <string name="toast_reauth_before_delete">Please sign out and sign in again before deleting your account</string>
+    <string name="toast_delete_account_failed">Failed to delete account: %1$s</string>
+    <string name="toast_could_not_open_link">Could not open link</string>
+    <string name="toast_no_email_app">No email app found</string>
+    <string name="share_app_chooser_title">Share via</string>
+    <string name="share_app_subject">Quizly — Quiz app</string>
+    <string name="share_app_message">Check out Quizly — fun quizzes! https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="support_email_subject">Quizly support request</string>
+
+    <string name="onboarding_eyebrow">Government &amp; competitive exam prep</string>
+    <string name="onboarding_welcome_prefix">Welcome to</string>
+    <string name="onboarding_tagline_primary">Topic-wise MCQs for UPSC, SSC, banking, railways, state PSCs, defence, and more — timed practice, exam mode, and clear solutions.</string>
+    <string name="onboarding_tagline_secondary">Daily challenges, quizzes from your PDFs, multiplayer rooms, and XP leaderboards to track every session.</string>
+    <string name="onboarding_feature_learn">Exam prep</string>
+    <string name="onboarding_feature_topics">Syllabus topics</string>
+    <string name="onboarding_feature_xp">XP &amp; ranks</string>
+    <string name="onboarding_get_started">Get started</string>
+
+    <string-array name="language_names">
+        <item>English</item>
+        <item>हिंदी</item>
+        <item>मराठी</item>
+        <item>বাংলা</item>
+        <item>ಕನ್ನಡ</item>
+        <item>தமிழ்</item>
+    </string-array>
+
+    <!-- Theme mode spinner: order must match the "light / dark / system" list in SettingsFragment -->
+    <string-array name="theme_mode_names">
+        <item>Light</item>
+        <item>Dark</item>
+        <item>System default</item>
+    </string-array>
+
+    <string name="home_modes_summary">How to play: pick exams below for solo AI MCQs, use Custom Quiz for your topic or PDF, or 1v1 for a live match. Previous-year tags appear only when the item is from a verified pack.</string>
+    <string name="home_card_1v1_subtitle">Live head-to-head — same topic list as create room</string>
+    <string name="home_card_custom_subtitle">Solo — topic chips or your PDF; AI-generated questions</string>
+    <string name="multiplayer_menu_subtitle">Create or join a room — timed MCQs versus one opponent</string>
+    <string name="gov_exam_gate_card_title">GATE prep</string>
+    <string name="gov_exam_gate_card_subtitle">GATE streams and technical govt jobs</string>
+    <string name="question_source_pyq_format">PYQ · %1$s · %2$d</string>
+    <string name="question_source_pyq_label_only">PYQ · %1$s</string>
+</resources>

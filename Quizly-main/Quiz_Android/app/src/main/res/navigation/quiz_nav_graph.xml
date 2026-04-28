@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/quiz_nav_graph"
+    app:startDestination="@id/quizLoadingFragment">
+
+    <!-- Single Player Quiz Flow -->
+    <fragment
+        android:id="@+id/quizLoadingFragment"
+        android:name="com.example.quizz_app.ui.quiz.QuizLoadingFragment"
+        android:label="Loading Quiz"
+        tools:layout="@layout/fragment_quiz_loading">
+        <action
+            android:id="@+id/action_quizLoadingFragment_to_quizFragment"
+            app:destination="@id/quizFragment"
+            app:popUpTo="@id/quizLoadingFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/quizFragment"
+        android:name="com.example.quizz_app.ui.quiz.QuizFragment"
+        android:label="Quiz"
+        tools:layout="@layout/fragment_quiz">
+        <action
+            android:id="@+id/action_quizFragment_to_resultFragment"
+            app:destination="@id/resultFragment"
+            app:popUpTo="@id/quizFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.example.quizz_app.ui.result.ResultFragment"
+        android:label="Results"
+        tools:layout="@layout/fragment_result" />
+
+    <!-- Multiplayer Flow (all inside QuizActivity) -->
+    <fragment
+        android:id="@+id/multiplayerMenuFragment"
+        android:name="com.example.quizz_app.ui.multiplayer.MultiplayerMenuFragment"
+        android:label="1v1 Battle"
+        tools:layout="@layout/fragment_multiplayer_menu">
+        <action
+            android:id="@+id/action_multiplayerMenuFragment_to_createRoomOptionsFragment"
+            app:destination="@id/createRoomOptionsFragment" />
+        <action
+            android:id="@+id/action_multiplayerMenuFragment_to_waitingRoomFragment"
+            app:destination="@id/waitingRoomFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createRoomOptionsFragment"
+        android:name="com.example.quizz_app.ui.multiplayer.CreateRoomOptionsFragment"
+        android:label="Create Room"
+        tools:layout="@layout/fragment_create_room_options">
+        <action
+            android:id="@+id/action_createRoomOptionsFragment_to_waitingRoomFragment"
+            app:destination="@id/waitingRoomFragment"
+            app:popUpTo="@id/multiplayerMenuFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/waitingRoomFragment"
+        android:name="com.example.quizz_app.ui.multiplayer.WaitingRoomFragment"
+        android:label="Waiting Room"
+        tools:layout="@layout/fragment_waiting_room">
+        <action
+            android:id="@+id/action_waitingRoomFragment_to_multiplayerQuizFragment"
+            app:destination="@id/multiplayerQuizFragment"
+            app:popUpTo="@id/waitingRoomFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/multiplayerQuizFragment"
+        android:name="com.example.quizz_app.ui.multiplayer.MultiplayerQuizFragment"
+        android:label="1v1 Quiz"
+        tools:layout="@layout/fragment_multiplayer_quiz">
+        <action
+            android:id="@+id/action_multiplayerQuizFragment_to_multiplayerResultFragment"
+            app:destination="@id/multiplayerResultFragment"
+            app:popUpTo="@id/multiplayerQuizFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/multiplayerResultFragment"
+        android:name="com.example.quizz_app.ui.multiplayer.MultiplayerResultFragment"
+        android:label="Results"
+        tools:layout="@layout/fragment_multiplayer_result" />
+
+</navigation>
